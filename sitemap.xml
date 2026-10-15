@@ -1,38 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://screentranslate.com/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://screentranslate.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/"/>
+    <lastmod>2026-10-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://screentranslate.com/nasil-kullanilir</loc>
-    <lastmod>2026-10-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/nasil-kullanilir"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/how-to-use"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/nasil-kullanilir"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://screentranslate.com/en/how-to-use</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/nasil-kullanilir"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/how-to-use"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/nasil-kullanilir"/>
+    <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://screentranslate.com/hakkimizda</loc>
-    <lastmod>2026-10-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/hakkimizda"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/hakkimizda"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://screentranslate.com/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/hakkimizda"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/hakkimizda"/>
+    <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://screentranslate.com/yardim-sss</loc>
-    <lastmod>2026-10-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/yardim-sss"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/yardim-sss"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://screentranslate.com/en/faq</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/yardim-sss"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/yardim-sss"/>
+    <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://screentranslate.com/gizlilik-politikasi</loc>
-    <lastmod>2026-10-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/gizlilik-politikasi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/gizlilik-politikasi"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://screentranslate.com/en/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/gizlilik-politikasi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/gizlilik-politikasi"/>
+    <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://screentranslate.com/kullanici-sozlesmesi</loc>
-    <lastmod>2026-10-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/kullanici-sozlesmesi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/kullanici-sozlesmesi"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://screentranslate.com/en/terms</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://screentranslate.com/kullanici-sozlesmesi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentranslate.com/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentranslate.com/kullanici-sozlesmesi"/>
+    <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>

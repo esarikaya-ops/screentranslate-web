@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Use — Screen Translate</title>
+  <meta name="description" content="Setup and usage guide for Screen Translate.">
+  <link rel="canonical" href="https://screentranslate.com/en/how-to-use">
+  <link rel="alternate" hreflang="tr" href="https://screentranslate.com/nasil-kullanilir">
+  <link rel="alternate" hreflang="en" href="https://screentranslate.com/en/how-to-use">
+  <link rel="alternate" hreflang="x-default" href="https://screentranslate.com/nasil-kullanilir">
+  <link rel="icon" href="../favicon.ico">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Screen Translate">
+  <meta property="og:title" content="How to Use — Screen Translate">
+  <meta property="og:description" content="Setup and usage guide for Screen Translate.">
+  <meta property="og:url" content="https://screentranslate.com/en/how-to-use">
+  <meta property="og:image" content="https://screentranslate.com/logo.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="How to Use — Screen Translate">
+  <meta name="twitter:description" content="Setup and usage guide for Screen Translate.">
+  <meta name="twitter:image" content="https://screentranslate.com/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+  body { margin: 0; background: #0b0b0d; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  ::selection { background: #ff7d4d; color: #0b0b0d; }
+  a { text-decoration: none; }
+  @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+  @keyframes pulseGlow { 0%,100% { opacity: .45; } 50% { opacity: .85; } }
+  @keyframes tapRing { 0% { transform: scale(.7); opacity: .95; } 70% { transform: scale(1.55); opacity: 0; } 100% { transform: scale(1.55); opacity: 0; } }
+  .shot { position: relative; display: block; }
+  .tap-ring { position: absolute; width: 18%; aspect-ratio: 1; border: 3px solid #ff7a3d; border-radius: 50%; box-shadow: 0 0 10px rgba(255,122,61,.55); animation: tapRing 1.9s ease-out infinite; pointer-events: none; }
+  .shot:hover img { filter: brightness(1.06); }
+  @media (prefers-reduced-motion: reduce) { .tap-ring { animation: none; opacity: .55; } }
+  .nav-desktop { display: none; }
+  .nav-hamburger { display: flex; }
+  .mobile-menu-panel { display: none; }
+  #nav-toggle:checked ~ .mobile-menu-panel { display: flex !important; }
+  label[for="nav-toggle"] { -webkit-tap-highlight-color: transparent; }
+  @media (min-width: 1080px) {
+    .nav-desktop { display: flex !important; }
+    .nav-hamburger { display: none !important; }
+    #nav-toggle:checked ~ .mobile-menu-panel { display: none !important; }
+  }
+  </style>
+</head>
+<body>
+<div id="dc-root"><div class="sc-host"><div style="position: relative; background: rgb(11, 11, 13); color: rgb(244, 242, 239); font-family: &quot;Instrument Sans&quot;, sans-serif; overflow-x: hidden; min-height: 100vh;">
+
+  <div style="position: absolute; inset: 0px; pointer-events: none; z-index: 0; background-image: linear-gradient(rgba(255, 255, 255, 0.027) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.027) 1px, transparent 1px); background-size: 68px 68px; mask-image: radial-gradient(120% 60% at 50% 0%, rgb(0, 0, 0) 0%, transparent 65%);"></div>
+  <div style="position: absolute; top: -260px; right: -160px; width: 680px; height: 680px; border-radius: 50%; background: radial-gradient(circle, rgba(255, 125, 77, 0.18) 0%, transparent 62%); filter: blur(20px); pointer-events: none; z-index: 0; animation: 7s ease-in-out 0s infinite normal none running pulseGlow;"></div>
+
+  <header style="position: sticky; top: 0px; z-index: 100; backdrop-filter: blur(14px); background: rgba(11, 11, 13, 0.72); border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+    <input type="checkbox" id="nav-toggle" style="position:absolute;opacity:0;width:0;height:0;pointer-events:none;">
+    <div style="max-width: 1200px; margin: 0px auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px;">
+      <a href="index.html" style="display: flex; align-items: center; gap: 10px;">
+        <img src="../logo.jpg" alt="Screen Translate" style="width: 34px; height: 34px; border-radius: 9px; object-fit: cover; box-shadow: rgba(255, 255, 255, 0.1) 0px 0px 0px 1px;">
+        <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 16px; letter-spacing: -0.01em; color: rgb(244, 242, 239);">Screen Translate</span>
+      </a>
+      <nav style="display: flex; align-items: center; gap: 18px;">
+        <div class="nav-desktop" style="align-items: center; gap: 18px;">
+          <a href="index.html#modes" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">Modes</a>
+          <a href="index.html#engines" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">Engines</a>
+          <a href="how-to-use.html" style="color: rgb(255, 125, 77); font-size: 14px; font-weight: 600;">How to Use</a>
+          <a href="faq.html" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">FAQ</a>
+          <a href="about.html" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">About</a>
+          <a href="privacy-policy.html" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">Privacy</a>
+          <a href="terms.html" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">Terms</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 2px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.04em; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 999px; padding: 4px 6px;"><a href="../nasil-kullanilir" hreflang="tr" style="color: rgb(201, 196, 188); font-weight: 500; padding: 2px 7px; border-radius: 999px; background: transparent;">TR</a><a href="/en/how-to-use" hreflang="en" style="color: rgb(11, 11, 13); font-weight: 700; padding: 2px 7px; border-radius: 999px; background: rgb(255, 125, 77);">EN</a></div>
+                <a href="https://play.google.com/store/apps/details?id=com.esarikaya.screentranslate" target="_blank" style="background: rgb(255, 125, 77); color: rgb(11, 11, 13); font-weight: 600; font-size: 14px; padding: 9px 18px; border-radius: 999px; box-shadow: rgba(255, 125, 77, 0.6) 0px 6px 24px -6px;">Download</a>
+        <label class="nav-hamburger" for="nav-toggle" aria-label="Menu" style="flex-direction: column; gap: 5px; width: 42px; height: 42px; align-items: center; justify-content: center; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 11px; cursor: pointer; padding: 0px;">
+          <span style="display: block; width: 19px; height: 2px; background: rgb(244, 242, 239); border-radius: 2px;"></span>
+          <span style="display: block; width: 19px; height: 2px; background: rgb(244, 242, 239); border-radius: 2px;"></span>
+          <span style="display: block; width: 19px; height: 2px; background: rgb(244, 242, 239); border-radius: 2px;"></span>
+        </label>
+      </nav>
+    </div>
+    <div class="mobile-menu-panel" style="flex-direction: column; padding: 6px 24px 22px; background: rgba(11, 11, 13, 0.98); border-top: 1px solid rgba(255, 255, 255, 0.07);">
+      <a href="index.html#modes" style="padding: 14px 2px; color: rgb(216, 211, 202); font-size: 16px; font-weight: 500; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">Modes</a>
+      <a href="index.html#engines" style="padding: 14px 2px; color: rgb(216, 211, 202); font-size: 16px; font-weight: 500; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">Engines</a>
+      <a href="how-to-use.html" style="padding: 14px 2px; color: rgb(255, 125, 77); font-size: 16px; font-weight: 600; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">How to Use</a>
+      <a href="faq.html" style="padding: 14px 2px; color: rgb(216, 211, 202); font-size: 16px; font-weight: 500; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">FAQ</a>
+      <a href="about.html" style="padding: 14px 2px; color: rgb(216, 211, 202); font-size: 16px; font-weight: 500; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">About</a>
+      <a href="privacy-policy.html" style="padding: 13px 2px; color: rgb(154, 149, 141); font-size: 15px; font-weight: 500; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">Privacy Policy</a>
+      <a href="terms.html" style="padding: 13px 2px; color: rgb(154, 149, 141); font-size: 15px; font-weight: 500;">Terms of Service</a>
+    </div>
+  </header>
+
+  <main style="position: relative; z-index: 1;">
+
+    <section style="max-width: 1000px; margin: 0px auto; padding: clamp(56px, 8vw, 100px) 24px 30px; text-align: center;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; border: 1px solid rgba(255, 125, 77, 0.3); border-radius: 999px; background: rgba(255, 125, 77, 0.06); margin-bottom: 26px;">
+        <span style="width: 6px; height: 6px; border-radius: 50%; background: rgb(255, 125, 77); box-shadow: rgb(255, 125, 77) 0px 0px 10px;"></span>
+        <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.08em; color: rgb(255, 185, 151);">STEP-BY-STEP GUIDE · 18 STEPS</span>
+      </div>
+      <h1 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1.03; letter-spacing: -0.03em; margin: 0px auto 20px; color: rgb(246, 244, 241); max-width: 14ch; text-wrap: balance;">How do I use it?</h1>
+      <p style="font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.6; color: rgb(168, 162, 154); margin: 0px auto; max-width: 50ch;">From setup to your first translation — start translating everything on your screen in a couple of minutes.</p>
+    </section>
+
+    <section style="max-width: 1000px; margin: 0px auto; padding: 30px 24px 20px;">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 18px;">
+        <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(124, 231, 216);">VIDEO TUTORIAL</div>
+        <div style="width: 236px; max-width: 100%; padding: 8px; border-radius: 34px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: rgba(0, 0, 0, 0.7) 0px 40px 74px -24px;">
+          <div style="position: relative; width: 100%; padding-bottom: 177.78%; border-radius: 26px; overflow: hidden; background: rgb(0, 0, 0);">
+            <iframe src="https://www.youtube.com/embed/Cs7JPNrXpKY" allowfullscreen="" title="How to Use Screen Translate" style="position: absolute; inset: 0px; width: 100%; height: 100%; border: 0px;"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+      <section style="max-width: 1000px; margin: 0px auto; padding: 44px 24px 8px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
+          <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">SETUP AND PERMISSIONS</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 10px; margin: 0 0 6px; padding: 11px 15px; border-radius: 12px; background: rgba(255, 125, 77, 0.07); border: 1px solid rgba(255, 125, 77, 0.22);"><span style="flex: 0 0 auto; width: 20px; height: 20px; border-radius: 50%; border: 3px solid rgb(255, 122, 61); display: inline-block;"></span><p style="margin: 0; font-size: 0.93rem; line-height: 1.5; color: rgb(201, 196, 188);">In the screenshots, the <strong style="color: rgb(255, 185, 151);">highlighted area</strong> and the numbered labels show where to tap in that step. Click an image to open it full size.</p></div>
+        <h2 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -0.02em; margin: 14px 0px 8px; color: rgb(246, 244, 241);">Setup and permissions</h2>
+      </section>
+
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/01.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/01.jpg" alt="Ads and data consent" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">1</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Ads and data consent</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">On first launch the app asks for consent to show ads; grant it or not, as you prefer.</p>
+              
+              
+                <div style="margin-top: 6px; padding: 12px 15px; border-radius: 12px; background: rgba(255, 125, 77, 0.06); border-left: 3px solid rgb(255, 125, 77);">
+                  <p style="font-size: 0.92rem; line-height: 1.55; color: rgb(201, 196, 188); margin: 0px;"><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; color: rgb(255, 185, 151); letter-spacing: 0.05em;">NOTE · </span>This consent only applies in regions and countries where it is legally required.</p>
+                </div>
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/02.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/02.jpg" alt="Accept the terms of service" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">2</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Accept the terms of service</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Read and accept our terms of service.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/03.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/03.jpg" alt="Tap Start" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">3</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Tap Start</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Tap the START button to begin setup.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/04.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/04.jpg" alt="Display over other apps permission" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">4</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Display over other apps</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Grant the permission Screen Translate needs to run on top of other apps. It is what lets translations appear live on your screen.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/05.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/05.jpg" alt="Find the app" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">5</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Find the app</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">On the settings page that opens, find Screen Translate and tap it.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/06.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/06.jpg" alt="Turn the permission on" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">6</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Turn the permission on</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Switch the toggle on to confirm.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/07.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/07.jpg" alt="Screen recording permission" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">7</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Screen recording permission</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Tap Start here to allow screen recording.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+    
+      <section style="max-width: 1000px; margin: 0px auto; padding: 44px 24px 8px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
+          <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">FIRST RUN AND SETTINGS</span>
+        </div>
+        <h2 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -0.02em; margin: 14px 0px 8px; color: rgb(246, 244, 241);">First run and settings</h2>
+      </section>
+
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/08.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/08.jpg" alt="Language selection" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"><span class="tap-ring" style="left: 37.9%; top: 11.0%; margin: -9% 0 0 -9%;"></span></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">8</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Language selection</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">On the overlay panel that appears, tap the language button. Then choose your source and target language and tap OK.</p>
+              
+              
+                <div style="margin-top: 6px; padding: 12px 15px; border-radius: 12px; background: rgba(255, 125, 77, 0.06); border-left: 3px solid rgb(255, 125, 77);">
+                  <p style="font-size: 0.92rem; line-height: 1.55; color: rgb(201, 196, 188); margin: 0px;"><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; color: rgb(255, 185, 151); letter-spacing: 0.05em;">NOTE · </span>No translation will appear until you have chosen your languages.</p>
+                </div>
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/09.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/09.jpg" alt="Searching for a language" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">9</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Searching for a language</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">You can also search on the language selection screen.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/10.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/10.jpg" alt="Start translating" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"><span class="tap-ring" style="left: 22.9%; top: 15.4%; margin: -9% 0 0 -9%;"></span></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">10</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Start translating</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Use the play button to start translating, or go to the settings page to adjust a few options first.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/11.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/11.jpg" alt="Background opacity" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">11</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Background opacity</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Setting the background opacity to 100% hides the original text underneath.</p>
+              
+              
+                <div style="margin-top: 6px; padding: 12px 15px; border-radius: 12px; background: rgba(255, 125, 77, 0.06); border-left: 3px solid rgb(255, 125, 77);">
+                  <p style="font-size: 0.92rem; line-height: 1.55; color: rgb(201, 196, 188); margin: 0px;"><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; color: rgb(255, 185, 151); letter-spacing: 0.05em;">NOTE · </span>On newer Android versions (API 33 and above) the original text underneath is not hidden completely, even at 100%. This is a restriction of the Android platform itself.</p>
+                </div>
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/12.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/12.jpg" alt="OCR and translation engine" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">12</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">OCR and translation engine</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">This section is where you choose the engine that extracts text from the screen (OCR) and the translation service.</p>
+              
+              
+              
+                <div style="margin-top: 12px; padding: 14px 16px; border-radius: 12px; background: rgba(55, 219, 200, 0.06); border: 1px solid rgba(55, 219, 200, 0.18);">
+                  <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(124, 231, 216); letter-spacing: 0.05em; margin-bottom: 10px;">WORTH KNOWING</div>
+                  <div style="display: flex; flex-direction: column; gap: 8px;">
+                    
+                      <div style="display: flex; gap: 9px; font-size: 0.92rem; line-height: 1.5; color: rgb(201, 196, 188);"><span style="color: rgb(55, 219, 200); margin-top: 2px;">•</span><span>The ML Kit products are free.</span></div>
+                    
+                      <div style="display: flex; gap: 9px; font-size: 0.92rem; line-height: 1.5; color: rgb(201, 196, 188);"><span style="color: rgb(55, 219, 200); margin-top: 2px;">•</span><span>For the most reliable results, we recommend ML Kit OCR only for the Latin alphabet.</span></div>
+                    
+                      <div style="display: flex; gap: 9px; font-size: 0.92rem; line-height: 1.5; color: rgb(201, 196, 188);"><span style="color: rgb(55, 219, 200); margin-top: 2px;">•</span><span>ML Kit translation needs language packs. They download automatically; if something goes wrong you can also download them manually from Settings → Offline Languages.</span></div>
+                    
+                  </div>
+                </div>
+              
+              
+                <span style="display: inline-block; margin-top: 12px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.02em; color: rgb(255, 185, 151); padding: 6px 12px; border-radius: 999px; background: rgba(255, 125, 77, 0.08); border: 1px solid rgba(255, 125, 77, 0.24);">PRO · for higher quality, Cloud Vision / Azure OCR + DeepL / Claude / ChatGPT / Groq translation</span>
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/13.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/13.jpg" alt="ML Kit OCR — entirely on device" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">13</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">ML Kit OCR — entirely on device</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">ML Kit OCR runs entirely on your device. Nothing is sent to any translation service over the internet.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/14.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/14.jpg" alt="ML Kit translation — entirely on device" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">14</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">ML Kit translation — entirely on device</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">ML Kit translation also runs entirely on your device; your data never leaves it.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+    
+      <section style="max-width: 1000px; margin: 0px auto; padding: 44px 24px 8px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
+          <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">USING IT, AND A FEW TRICKS</span>
+        </div>
+        <h2 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -0.02em; margin: 14px 0px 8px; color: rgb(246, 244, 241);">Using it, and a few tricks</h2>
+      </section>
+
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/15.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/15.jpg" alt="Compact panel (play / pause)" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"><span class="tap-ring" style="left: 10.0%; top: 14.4%; margin: -9% 0 0 -9%;"></span></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">15</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Compact panel (play / pause)</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">When the overlay panel is collapsed it becomes a play/pause control only. Double-tap to expand it again, or single-tap to start and stop translating.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/16.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/16.jpg" alt="Restarting" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">16</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Restarting</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">After a single tap on play, you are asked for the screen recording permission again. Grant it and translation starts.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/17.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/17.jpg" alt="Carry on using your phone" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">17</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Carry on using your phone</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Once the first translations appear you can simply carry on using your phone. Your taps clear the translations and a fresh translation of the screen arrives.</p>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Sometimes a new translation does not quite cover the original text, or lands in the wrong place; tap an empty spot on the screen to make the translations settle correctly.</p>
+              
+              
+              
+              
+              
+            </div>
+          </div>
+        </section>
+      
+    
+      <section style="max-width: 1000px; margin: 0px auto; padding: 44px 24px 8px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
+          <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">MODES</span>
+        </div>
+        <h2 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -0.02em; margin: 14px 0px 8px; color: rgb(246, 244, 241);">Modes</h2>
+      </section>
+
+      
+        <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 4vw, 44px); padding: 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <div style="flex: 0 0 auto;">
+              <div style="padding: 7px; border-radius: 30px; background: linear-gradient(165deg, rgb(36, 36, 39), rgb(13, 13, 16)); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: rgba(0, 0, 0, 0.6) 0px 24px 50px -20px;">
+                <a class="shot" href="../howto-gorseller/annotated/18.jpg" target="_blank" rel="noopener" title="Click to enlarge"><img src="../howto-gorseller/annotated/18.jpg" alt="Mode selection" loading="lazy" style="display: block; width: clamp(190px, 25vw, 232px); border-radius: 24px;"><span class="tap-ring" style="left: 53.1%; top: 11.3%; margin: -9% 0 0 -9%;"></span></a>
+              </div>
+            </div>
+            <div style="flex: 1 1 300px; min-width: 0px;">
+              <div style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0px 10px; border-radius: 10px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; margin-bottom: 14px;">18</div>
+              <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.28rem; margin: 0px 0px 10px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Mode selection</h3>
+              
+                <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">This button lets you pick a mode. Each one has its own strengths:</p>
+              
+              
+              
+              
+              
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-top: 16px;">
+                  
+                    <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(255, 125, 77);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Default mode</span></div>
+                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">Translates every piece of text it sees on the screen.</p>
+                    </div>
+                  
+                    <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(255, 125, 77);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Chat mode</span></div>
+                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">With a special accessibility permission, translates messages as they arrive in chat apps (WhatsApp, Instagram, Facebook). It only follows chat text and never asks for screen permission.</p>
+                    </div>
+                  
+                    <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(255, 125, 77);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Social media mode</span></div>
+                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">Filters out hashtags, comments, likes and similar noise so that only the main content is translated.</p>
+                    </div>
+                  
+                    <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(255, 125, 77);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Game mode</span></div>
+                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">Designed to run as lightly as possible, so there is no lag or stutter on screen.</p>
+                    </div>
+                  
+                    <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(255, 125, 77);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Touch mode</span></div>
+                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">Tap a word to translate just that word, or draw across a sentence to translate just that sentence. Double-tap an empty area to scroll the page.</p>
+                    </div>
+                  
+                    <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(255, 125, 77);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Custom region mode</span></div>
+                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">Translates only inside the area you mark out. Drag the corners to resize it.</p>
+                    </div>
+                  
+                    <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 125, 77, 0.07); border: 1px solid rgba(255, 125, 77, 0.28);">
+                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(255, 125, 77);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Manga mode</span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 9.5px; letter-spacing: 0.08em; color: rgb(255, 125, 77); padding: 2px 7px; border-radius: 999px; border: 1px solid rgba(255, 125, 77, 0.45);">NEW</span></div>
+                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">For manga and webtoon pages: finds the speech balloons, reads vertical Japanese and translates the whole page in one go. <a href="#manga" style="color: rgb(255, 125, 77);">Details below ↓</a></p>
+                    </div>
+                  
+                    <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(55, 219, 200);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Travel mode</span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 9.5px; letter-spacing: 0.08em; color: rgb(124, 231, 216); padding: 2px 7px; border-radius: 999px; border: 1px solid rgba(55, 219, 200, 0.4);">PRO</span></div>
+                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">Not in the mode picker — it is the <strong style="color: rgb(201, 196, 188);">Travel Translate</strong> button on the home screen. Photograph a menu, a sign or a document; the AI translates it instantly and adds a short context note.</p>
+                    </div>
+                  
+                </div>
+              
+            </div>
+          </div>
+        </section>
+      
+    
+
+    <section id="manga" style="max-width: 1000px; margin: 0px auto; padding: 44px 24px 8px;">
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
+        <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">NEW · v4.2</span>
+      </div>
+      <h2 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -0.02em; margin: 14px 0px 8px; color: rgb(246, 244, 241);">Manga mode and Manga OCR</h2>
+      <p style="font-size: 1.02rem; line-height: 1.6; color: rgb(168, 162, 154); max-width: 70ch; margin: 0px;">Manga mode is built for reading manga and webtoon pages: it finds the speech balloons, reads the text inside them (including vertical Japanese) and translates the whole page in <strong style="color: rgb(244, 242, 239); font-weight: 600;">a single request</strong> . The translations are drawn over the balloons; when you scroll, the new page is processed automatically.</p>
+    </section>
+
+    <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+      <div style="padding: 26px 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.22rem; margin: 0px 0px 18px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Starting Manga mode</h3>
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">1</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Choose Manga from the mode button</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">In the mode picker on the floating button, tap <strong style="color: rgb(244, 242, 239); font-weight: 600;">Manga</strong>. Set the source language to Japanese, Chinese or Korean, and the target language to your own.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">2</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Open your manga app and show a page</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">As soon as the page appears, the balloons are detected and the translations are placed over them. Fitting the text into the balloon is automatic.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">3</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Scroll and carry on</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">When you move to the next page the translation refreshes by itself. Each page is handled with a single translation request — on the free plan, only the minutes you spend translating count.</p>
+              </div>
+            </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+      <div style="padding: 26px 24px; border-radius: 20px; background: linear-gradient(rgba(255, 125, 77, 0.07), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 125, 77, 0.24);">
+        <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.22rem; margin: 0px 0px 8px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Manga OCR: a dedicated on-device engine for Japanese (optional)</h3>
+        <p style="font-size: 0.98rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 18px;">Standard OCR engines can struggle with vertical Japanese and with the handwriting-like fonts used in manga. <strong style="color: rgb(244, 242, 239); font-weight: 600;">Manga OCR</strong>is an additional recognition engine trained only on Japanese manga balloons, running entirely on your device. You download it once; after that, balloon text is read on your phone and the cloud is used only for the translation.</p>
+        <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 22px;">
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">1</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Settings › OCR Settings › OCR Engine</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">Pick <strong style="color: rgb(244, 242, 239); font-weight: 600;">Manga OCR</strong>from the list. The first time you select it, you are asked to confirm the download.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">2</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">A one-time download (~119 MB)</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">Wi-Fi is recommended. If the download is interrupted it resumes where it left off, and the files are integrity-checked. It does not increase the size of the app itself — it only downloads if you ask for it.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">3</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Carry on reading in Manga mode</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">Balloon positions still come from the standard engine you selected; Manga OCR re-reads the Japanese text inside each balloon. If a page is not Japanese, Manga OCR switches itself off and the standard engine carries on.</p>
+              </div>
+            </div>
+
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px;">
+            <div style="padding: 16px 17px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+              <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.08em; color: rgb(255, 185, 151); margin-bottom: 8px;">LANGUAGE</div>
+              <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239); margin-bottom: 6px;">Japanese only</div>
+              <p style="font-size: 0.88rem; line-height: 1.55; color: rgb(143, 138, 130); margin: 0px;">Manga OCR was trained for Japanese alone. For Chinese manhua and Korean webtoons, the standard engines (ML Kit, Azure, Cloud Vision) already work in Manga mode.</p>
+            </div>
+
+            <div style="padding: 16px 17px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+              <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.08em; color: rgb(255, 185, 151); margin-bottom: 8px;">PRIVACY</div>
+              <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239); margin-bottom: 6px;">Recognition on device</div>
+              <p style="font-size: 0.88rem; line-height: 1.55; color: rgb(143, 138, 130); margin: 0px;">The model runs on your device; balloon images are never sent to the cloud for recognition. Only the text that was read is sent, for translation.</p>
+            </div>
+
+            <div style="padding: 16px 17px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+              <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.08em; color: rgb(255, 185, 151); margin-bottom: 8px;">SPEED</div>
+              <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239); margin-bottom: 6px;">3–6 s per page</div>
+              <p style="font-size: 0.88rem; line-height: 1.55; color: rgb(143, 138, 130); margin: 0px;">On a mid-range phone a typical page is translated in 3–6 seconds (it depends on the number of balloons). Newer, more powerful devices are faster.</p>
+            </div>
+
+            <div style="padding: 16px 17px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+              <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.08em; color: rgb(255, 185, 151); margin-bottom: 8px;">REMOVING IT</div>
+              <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239); margin-bottom: 6px;">Remove it whenever you like</div>
+              <p style="font-size: 0.88rem; line-height: 1.55; color: rgb(143, 138, 130); margin: 0px;">Settings › Privacy and Data › <strong style='color: rgb(201, 196, 188);'>Clear Translation Cache</strong> also deletes the model. You can download it again if you want to.</p>
+            </div>
+
+        </div>
+        <p style="font-size: 0.86rem; line-height: 1.55; color: rgb(120, 116, 109); margin: 18px 0px 0px;">Manga OCR is based on the open-source <em>manga-ocr</em> model (Apache 2.0). It requires Android 7.0 or above.</p>
+      </div>
+    </section>
+
+    <section style="max-width: 1000px; margin: 0px auto; padding: 50px 24px 90px; text-align: center;">
+      <div style="padding: 40px 32px; border-radius: 24px; background: linear-gradient(145deg, rgba(255, 125, 77, 0.12), rgba(20, 20, 23, 0.5)); border: 1px solid rgba(255, 125, 77, 0.22);">
+        <h2 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: -0.02em; margin: 0px 0px 10px; color: rgb(246, 244, 241);">Need more help?</h2>
+        <p style="font-size: 1.02rem; color: rgb(168, 162, 154); margin: 0px 0px 26px;">Have a look at the FAQ, or write to us directly.</p>
+        <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+          <a href="faq.html" style="background: rgb(255, 125, 77); color: rgb(11, 11, 13); font-weight: 600; font-size: 15px; padding: 14px 26px; border-radius: 13px;">Help &amp; FAQ</a>
+          <a href="mailto:info@screentranslate.com" style="background: rgba(255, 255, 255, 0.04); color: rgb(244, 242, 239); font-weight: 600; font-size: 15px; padding: 14px 26px; border-radius: 13px; border: 1px solid rgba(255, 255, 255, 0.12);">info@screentranslate.com</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer style="position: relative; z-index: 1; border-top: 1px solid rgba(255, 255, 255, 0.07); background: rgb(10, 10, 12);">
+    <div style="max-width: 1200px; margin: 0px auto; padding: 52px 24px 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 14px;">
+          <img src="../logo.jpg" alt="Screen Translate" style="width: 32px; height: 32px; border-radius: 8px; object-fit: cover;">
+          <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; color: rgb(244, 242, 239);">Screen Translate</span>
+        </div>
+        <p style="font-size: 13.5px; color: rgb(143, 138, 130); line-height: 1.6; max-width: 26ch; margin: 0px;">Real-time screen translation for Android.</p>
+      </div>
+      <div>
+        <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; color: rgb(111, 106, 99); margin-bottom: 16px;">Product</div>
+        <div style="display: flex; flex-direction: column; gap: 11px;">
+          <a href="index.html#modes" style="font-size: 14px; color: rgb(183, 178, 170);">Modes</a>
+          <a href="index.html#engines" style="font-size: 14px; color: rgb(183, 178, 170);">Engines</a>
+          <a href="index.html#features" style="font-size: 14px; color: rgb(183, 178, 170);">Features</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; color: rgb(111, 106, 99); margin-bottom: 16px;">Help</div>
+        <div style="display: flex; flex-direction: column; gap: 11px;">
+          <a href="how-to-use.html" style="font-size: 14px; color: rgb(183, 178, 170);">How to Use</a>
+          <a href="faq.html" style="font-size: 14px; color: rgb(183, 178, 170);">Help &amp; FAQ</a>
+          <a href="about.html" style="font-size: 14px; color: rgb(183, 178, 170);">About</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; color: rgb(111, 106, 99); margin-bottom: 16px;">Legal</div>
+        <div style="display: flex; flex-direction: column; gap: 11px;">
+          <a href="privacy-policy.html" style="font-size: 14px; color: rgb(183, 178, 170);">Privacy Policy</a>
+          <a href="terms.html" style="font-size: 14px; color: rgb(183, 178, 170);">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+    <div style="max-width: 1200px; margin: 0px auto; padding: 20px 24px 40px; border-top: 1px solid rgba(255, 255, 255, 0.06); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+      <span style="font-size: 12.5px; color: rgb(111, 106, 99);">© 2026 Screen Translate · Built by AURSAL.</span>
+      <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; color: rgb(111, 106, 99);">com.esarikaya.screentranslate</span>
+    </div>
+  </footer></div></div></div>
+</body>
+</html>

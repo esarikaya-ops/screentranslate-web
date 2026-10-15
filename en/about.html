@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Screen Translate</title>
+  <meta name="description" content="The story behind Screen Translate, its vision and how it was built.">
+  <link rel="canonical" href="https://screentranslate.com/en/about">
+  <link rel="alternate" hreflang="tr" href="https://screentranslate.com/hakkimizda">
+  <link rel="alternate" hreflang="en" href="https://screentranslate.com/en/about">
+  <link rel="alternate" hreflang="x-default" href="https://screentranslate.com/hakkimizda">
+  <link rel="icon" href="../favicon.ico">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Screen Translate">
+  <meta property="og:title" content="About — Screen Translate">
+  <meta property="og:description" content="The story behind Screen Translate, its vision and how it was built.">
+  <meta property="og:url" content="https://screentranslate.com/en/about">
+  <meta property="og:image" content="https://screentranslate.com/logo.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="About — Screen Translate">
+  <meta name="twitter:description" content="The story behind Screen Translate, its vision and how it was built.">
+  <meta name="twitter:image" content="https://screentranslate.com/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+  body { margin: 0; background: #0b0b0d; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  ::selection { background: #ff7d4d; color: #0b0b0d; }
+  a { text-decoration: none; }
+  @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+  @keyframes pulseGlow { 0%,100% { opacity: .45; } 50% { opacity: .85; } }
+  .nav-desktop { display: none; }
+  .nav-hamburger { display: flex; }
+  .mobile-menu-panel { display: none; }
+  #nav-toggle:checked ~ .mobile-menu-panel { display: flex !important; }
+  label[for="nav-toggle"] { -webkit-tap-highlight-color: transparent; }
+  @media (min-width: 1080px) {
+    .nav-desktop { display: flex !important; }
+    .nav-hamburger { display: none !important; }
+    #nav-toggle:checked ~ .mobile-menu-panel { display: none !important; }
+  }
+  </style>
+</head>
+<body>
+<div id="dc-root"><div class="sc-host"><div style="position: relative; background: rgb(11, 11, 13); color: rgb(244, 242, 239); font-family: &quot;Instrument Sans&quot;, sans-serif; overflow-x: hidden; min-height: 100vh;">
+
+  <div style="position: absolute; inset: 0px; pointer-events: none; z-index: 0; background-image: linear-gradient(rgba(255, 255, 255, 0.027) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.027) 1px, transparent 1px); background-size: 68px 68px; mask-image: radial-gradient(120% 70% at 50% 0%, rgb(0, 0, 0) 0%, transparent 68%);"></div>
+  <div style="position: absolute; top: -260px; right: -160px; width: 680px; height: 680px; border-radius: 50%; background: radial-gradient(circle, rgba(255, 125, 77, 0.18) 0%, transparent 62%); filter: blur(20px); pointer-events: none; z-index: 0; animation: 7s ease-in-out 0s infinite normal none running pulseGlow;"></div>
+
+  <header style="position: sticky; top: 0px; z-index: 100; backdrop-filter: blur(14px); background: rgba(11, 11, 13, 0.72); border-bottom: 1px solid rgba(255, 255, 255, 0.07);">
+    <input type="checkbox" id="nav-toggle" style="position:absolute;opacity:0;width:0;height:0;pointer-events:none;">
+    <div style="max-width: 1200px; margin: 0px auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px;">
+      <a href="index.html" style="display: flex; align-items: center; gap: 10px;">
+        <img src="../logo.jpg" alt="Screen Translate" style="width: 34px; height: 34px; border-radius: 9px; object-fit: cover; box-shadow: rgba(255, 255, 255, 0.1) 0px 0px 0px 1px;">
+        <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 16px; letter-spacing: -0.01em; color: rgb(244, 242, 239);">Screen Translate</span>
+      </a>
+      <nav style="display: flex; align-items: center; gap: 18px;">
+        <div class="nav-desktop" style="align-items: center; gap: 18px;">
+          <a href="index.html#modes" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">Modes</a>
+          <a href="index.html#engines" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">Engines</a>
+          <a href="how-to-use.html" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">How to Use</a>
+          <a href="faq.html" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">FAQ</a>
+          <a href="about.html" style="color: rgb(255, 125, 77); font-size: 14px; font-weight: 600;">About</a>
+          <a href="privacy-policy.html" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">Privacy</a>
+          <a href="terms.html" style="color: rgb(201, 196, 188); font-size: 14px; font-weight: 500;">Terms</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 2px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.04em; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 999px; padding: 4px 6px;"><a href="../hakkimizda" hreflang="tr" style="color: rgb(201, 196, 188); font-weight: 500; padding: 2px 7px; border-radius: 999px; background: transparent;">TR</a><a href="/en/about" hreflang="en" style="color: rgb(11, 11, 13); font-weight: 700; padding: 2px 7px; border-radius: 999px; background: rgb(255, 125, 77);">EN</a></div>
+                <a href="https://play.google.com/store/apps/details?id=com.esarikaya.screentranslate" target="_blank" style="background: rgb(255, 125, 77); color: rgb(11, 11, 13); font-weight: 600; font-size: 14px; padding: 9px 18px; border-radius: 999px; box-shadow: rgba(255, 125, 77, 0.6) 0px 6px 24px -6px;">Download</a>
+        <label class="nav-hamburger" for="nav-toggle" aria-label="Menu" style="flex-direction: column; gap: 5px; width: 42px; height: 42px; align-items: center; justify-content: center; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 11px; cursor: pointer; padding: 0px;">
+          <span style="display: block; width: 19px; height: 2px; background: rgb(244, 242, 239); border-radius: 2px;"></span>
+          <span style="display: block; width: 19px; height: 2px; background: rgb(244, 242, 239); border-radius: 2px;"></span>
+          <span style="display: block; width: 19px; height: 2px; background: rgb(244, 242, 239); border-radius: 2px;"></span>
+        </label>
+      </nav>
+    </div>
+    <div class="mobile-menu-panel" style="flex-direction: column; padding: 6px 24px 22px; background: rgba(11, 11, 13, 0.98); border-top: 1px solid rgba(255, 255, 255, 0.07);">
+      <a href="index.html#modes" style="padding: 14px 2px; color: rgb(216, 211, 202); font-size: 16px; font-weight: 500; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">Modes</a>
+      <a href="index.html#engines" style="padding: 14px 2px; color: rgb(216, 211, 202); font-size: 16px; font-weight: 500; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">Engines</a>
+      <a href="how-to-use.html" style="padding: 14px 2px; color: rgb(216, 211, 202); font-size: 16px; font-weight: 500; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">How to Use</a>
+      <a href="faq.html" style="padding: 14px 2px; color: rgb(216, 211, 202); font-size: 16px; font-weight: 500; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">FAQ</a>
+      <a href="about.html" style="padding: 14px 2px; color: rgb(255, 125, 77); font-size: 16px; font-weight: 600; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">About</a>
+      <a href="privacy-policy.html" style="padding: 13px 2px; color: rgb(154, 149, 141); font-size: 15px; font-weight: 500; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">Privacy Policy</a>
+      <a href="terms.html" style="padding: 13px 2px; color: rgb(154, 149, 141); font-size: 15px; font-weight: 500;">Terms of Service</a>
+    </div>
+  </header>
+
+  <main style="position: relative; z-index: 1;">
+
+    <section style="max-width: 1000px; margin: 0px auto; padding: clamp(56px, 8vw, 104px) 24px 40px; text-align: center;">
+      <div style="display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; border: 1px solid rgba(255, 125, 77, 0.3); border-radius: 999px; background: rgba(255, 125, 77, 0.06); margin-bottom: 26px;">
+        <span style="width: 6px; height: 6px; border-radius: 50%; background: rgb(255, 125, 77); box-shadow: rgb(255, 125, 77) 0px 0px 10px;"></span>
+        <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.08em; color: rgb(255, 185, 151);">AURSAL · SCREEN TRANSLATE</span>
+      </div>
+      <h1 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1.03; letter-spacing: -0.03em; margin: 0px auto 20px; color: rgb(246, 244, 241); max-width: 16ch; text-wrap: balance;">Taking down the language barrier with technology.</h1>
+      <p style="font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.6; color: rgb(168, 162, 154); margin: 0px auto; max-width: 52ch;">The story behind Screen Translate, its vision and the team building it. We are making real-time screen translation on Android available to everyone.</p>
+    </section>
+
+    <section style="max-width: 1000px; margin: 0px auto; padding: 40px 24px;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px;">
+
+          <div style="padding: 26px 22px; border-radius: 18px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); text-align: center;">
+            <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: clamp(2rem, 4vw, 2.6rem); font-weight: 600; color: rgb(255, 125, 77); line-height: 1;">50+</div>
+            <div style="font-size: 13.5px; color: rgb(143, 138, 130); margin-top: 10px;">Supported languages</div>
+          </div>
+
+          <div style="padding: 26px 22px; border-radius: 18px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); text-align: center;">
+            <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: clamp(2rem, 4vw, 2.6rem); font-weight: 600; color: rgb(255, 125, 77); line-height: 1;">50</div>
+            <div style="font-size: 13.5px; color: rgb(143, 138, 130); margin-top: 10px;">OCR source languages</div>
+          </div>
+
+          <div style="padding: 26px 22px; border-radius: 18px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); text-align: center;">
+            <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: clamp(2rem, 4vw, 2.6rem); font-weight: 600; color: rgb(255, 125, 77); line-height: 1;">~1K</div>
+            <div style="font-size: 13.5px; color: rgb(143, 138, 130); margin-top: 10px;">Active users</div>
+          </div>
+
+          <div style="padding: 26px 22px; border-radius: 18px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); text-align: center;">
+            <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: clamp(2rem, 4vw, 2.6rem); font-weight: 600; color: rgb(255, 125, 77); line-height: 1;">99%</div>
+            <div style="font-size: 13.5px; color: rgb(143, 138, 130); margin-top: 10px;">Accuracy rate</div>
+          </div>
+
+      </div>
+    </section>
+
+    <section style="max-width: 900px; margin: 0px auto; padding: 50px 24px;">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+        <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
+        <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">WHAT IS SCREEN TRANSLATE?</span>
+      </div>
+      <p style="font-size: 1.12rem; line-height: 1.75; color: rgb(196, 191, 182); margin: 0px 0px 18px;">Screen Translate is an app that brings real-time screen translation to Android devices. Using advanced OCR and AI, it instantly translates any text on your screen into 50+ languages.</p>
+      <p style="font-size: 1.12rem; line-height: 1.75; color: rgb(196, 191, 182); margin: 0px 0px 18px;">From social media posts to websites, from games to messaging apps, it translates content as it appears and takes the language barrier out of the way.</p>
+      <p style="font-size: 1.12rem; line-height: 1.75; color: rgb(196, 191, 182); margin: 0px;"><span style="color: rgb(55, 219, 200); font-weight: 600;">Chat Mode</span> gives you uninterrupted real-time translation in WhatsApp, Telegram, Instagram and Discord — through the Accessibility API, with no screen capture at all.</p>
+    </section>
+
+    <section style="max-width: 1000px; margin: 0px auto; padding: 40px 24px;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
+        <div style="padding: 30px 28px; border-radius: 20px; background: linear-gradient(165deg, rgba(255, 125, 77, 0.09), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 125, 77, 0.2);">
+          <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.08em; margin-bottom: 14px;">MISSION</div>
+          <p style="font-size: 1.02rem; line-height: 1.65; color: rgb(208, 203, 194); margin: 0px;">To make communication easier worldwide by overcoming language barriers with technology, and to give everyone an equal chance at the world's knowledge.</p>
+        </div>
+        <div style="padding: 30px 28px; border-radius: 20px; background: linear-gradient(165deg, rgba(55, 219, 200, 0.08), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(55, 219, 200, 0.2);">
+          <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(124, 231, 216); letter-spacing: 0.08em; margin-bottom: 14px;">VISION</div>
+          <p style="font-size: 1.02rem; line-height: 1.65; color: rgb(208, 203, 194); margin: 0px;">To lead the way in AI-powered translation, so that every Android user has full access to digital content, whatever language they speak.</p>
+        </div>
+      </div>
+      <div style="margin-top: 16px; padding: 30px 28px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(143, 138, 130); letter-spacing: 0.08em; margin-bottom: 18px;">OUR VALUES</div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px;">
+          <div>
+            <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; color: rgb(244, 242, 239); margin-bottom: 7px;">Privacy</div>
+            <p style="font-size: 0.94rem; line-height: 1.55; color: rgb(157, 152, 143); margin: 0px;">For maximum privacy, the ML Kit OCR + ML Kit translation combination runs entirely offline; no data ever leaves your device.</p>
+          </div>
+          <div>
+            <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; color: rgb(244, 242, 239); margin-bottom: 7px;">Quality</div>
+            <p style="font-size: 0.94rem; line-height: 1.55; color: rgb(157, 152, 143); margin: 0px;">We keep improving our algorithms to deliver the most accurate translations possible.</p>
+          </div>
+          <div>
+            <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; color: rgb(244, 242, 239); margin-bottom: 7px;">Accessibility</div>
+            <p style="font-size: 0.94rem; line-height: 1.55; color: rgb(157, 152, 143); margin: 0px;">We offer a simple, clear and approachable experience for every kind of user.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="max-width: 900px; margin: 0px auto; padding: 60px 24px;">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 36px;">
+        <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
+        <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">HOW WE GOT HERE</span>
+      </div>
+      <div style="position: relative; padding-left: 34px;">
+        <div style="position: absolute; left: 5px; top: 6px; bottom: 6px; width: 1px; background: linear-gradient(rgba(255, 125, 77, 0.5), rgba(255, 255, 255, 0.08));"></div>
+
+          <div style="position: relative; margin-bottom: 30px;">
+            <span style="position: absolute; left: -34px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: rgb(11, 11, 13); border: 2px solid rgb(255, 125, 77); box-shadow: rgba(255, 125, 77, 0.5) 0px 0px 10px;"></span>
+            <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(255, 125, 77); letter-spacing: 0.04em; margin-bottom: 6px;">2023</div>
+            <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.18rem; margin: 0px 0px 8px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">The project begins</h3>
+            <p style="font-size: 0.98rem; line-height: 1.6; color: rgb(157, 152, 143); margin: 0px; max-width: 60ch;">Screen Translate started with the goal of breaking down language barriers. Work on the first prototype began.</p>
+          </div>
+
+          <div style="position: relative; margin-bottom: 30px;">
+            <span style="position: absolute; left: -34px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: rgb(11, 11, 13); border: 2px solid rgb(255, 125, 77); box-shadow: rgba(255, 125, 77, 0.5) 0px 0px 10px;"></span>
+            <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(255, 125, 77); letter-spacing: 0.04em; margin-bottom: 6px;">EARLY 2024</div>
+            <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.18rem; margin: 0px 0px 8px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">AI integration</h3>
+            <p style="font-size: 0.98rem; line-height: 1.6; color: rgb(157, 152, 143); margin: 0px; max-width: 60ch;">Google ML Kit OCR and TensorFlow were integrated. The first beta shipped with support for 5 languages.</p>
+          </div>
+
+          <div style="position: relative; margin-bottom: 30px;">
+            <span style="position: absolute; left: -34px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: rgb(11, 11, 13); border: 2px solid rgb(255, 125, 77); box-shadow: rgba(255, 125, 77, 0.5) 0px 0px 10px;"></span>
+            <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(255, 125, 77); letter-spacing: 0.04em; margin-bottom: 6px;">MID 2024</div>
+            <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.18rem; margin: 0px 0px 8px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Language support expanded</h3>
+            <p style="font-size: 0.98rem; line-height: 1.6; color: rgb(157, 152, 143); margin: 0px; max-width: 60ch;">Language support grew to 50, with full coverage of European, Asian and African languages through Cloud Vision OCR. Advanced security filters and sensitive-data protection were added.</p>
+          </div>
+
+          <div style="position: relative; margin-bottom: 30px;">
+            <span style="position: absolute; left: -34px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: rgb(11, 11, 13); border: 2px solid rgb(255, 125, 77); box-shadow: rgba(255, 125, 77, 0.5) 0px 0px 10px;"></span>
+            <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(255, 125, 77); letter-spacing: 0.04em; margin-bottom: 6px;">LATE 2024</div>
+            <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.18rem; margin: 0px 0px 8px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Android 15 optimization</h3>
+            <p style="font-size: 0.98rem; line-height: 1.6; color: rgb(157, 152, 143); margin: 0px; max-width: 60ch;">Android 15 compatibility, 16 KB page alignment and modern API support were added. Performance improved by 40%.</p>
+          </div>
+
+          <div style="position: relative; margin-bottom: 30px;">
+            <span style="position: absolute; left: -34px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: rgb(11, 11, 13); border: 2px solid rgb(255, 125, 77); box-shadow: rgba(255, 125, 77, 0.5) 0px 0px 10px;"></span>
+            <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(255, 125, 77); letter-spacing: 0.04em; margin-bottom: 6px;">DECEMBER 2024</div>
+            <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.18rem; margin: 0px 0px 8px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Chat Mode launch (v2.1.4)</h3>
+            <p style="font-size: 0.98rem; line-height: 1.6; color: rgb(157, 152, 143); margin: 0px; max-width: 60ch;">Real-time, uninterrupted translation in WhatsApp, Telegram, Instagram, Discord and 9+ other messaging apps through the Accessibility API. Automatic fallback across Gemini, Google Cloud and offline ML Kit.</p>
+          </div>
+
+          <div style="position: relative; margin-bottom: 30px;">
+            <span style="position: absolute; left: -34px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: rgb(11, 11, 13); border: 2px solid rgb(255, 125, 77); box-shadow: rgba(255, 125, 77, 0.5) 0px 0px 10px;"></span>
+            <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(255, 125, 77); letter-spacing: 0.04em; margin-bottom: 6px;">MARCH 2026</div>
+            <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.18rem; margin: 0px 0px 8px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Offline language pack management (v3.0.0)</h3>
+            <p style="font-size: 0.98rem; line-height: 1.6; color: rgb(157, 152, 143); margin: 0px; max-width: 60ch;">Offline translation in 28 languages for ML Kit, with manual pack management. A thorough cleanup removed 5,800+ lines of code — 40% faster startup. Android 16 compatibility completed.</p>
+          </div>
+
+          <div style="position: relative; margin-bottom: 30px;">
+            <span style="position: absolute; left: -34px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: rgb(11, 11, 13); border: 2px solid rgb(255, 125, 77); box-shadow: rgba(255, 125, 77, 0.5) 0px 0px 10px;"></span>
+            <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(255, 125, 77); letter-spacing: 0.04em; margin-bottom: 6px;">JUNE 2026</div>
+            <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.18rem; margin: 0px 0px 8px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Premium engines + Travel Mode (v4.1.0)</h3>
+            <p style="font-size: 0.98rem; line-height: 1.6; color: rgb(157, 152, 143); margin: 0px; max-width: 60ch;">DeepL, Claude, ChatGPT and Azure Translate added (Pro). Pixel-accurate recognition through Azure Vision OCR. The new Travel Mode: take a photo with the camera and get an instant AI translation plus a context note. The free trial was raised to 10.</p>
+          </div>
+
+          <div style="position: relative; margin-bottom: 30px;">
+            <span style="position: absolute; left: -34px; top: 4px; width: 11px; height: 11px; border-radius: 50%; background: rgb(11, 11, 13); border: 2px solid rgb(255, 125, 77); box-shadow: rgba(255, 125, 77, 0.5) 0px 0px 10px;"></span>
+            <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(255, 125, 77); letter-spacing: 0.04em; margin-bottom: 6px;">SEPTEMBER 2026</div>
+            <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.18rem; margin: 0px 0px 8px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Manga Mode + Manga OCR (v4.2.0)</h3>
+            <p style="font-size: 0.98rem; line-height: 1.6; color: rgb(157, 152, 143); margin: 0px; max-width: 60ch;">The new Manga mode finds speech balloons, reads vertical Japanese and translates a whole page in a single request. Optional on-device Manga OCR engine (~119 MB, Japanese). Groq, the ultra-fast translation engine (Pro). A new AURSAL splash screen, server protection through Google Play Integrity and 16 KB page support. Minimum Android 7.0.</p>
+          </div>
+
+      </div>
+    </section>
+
+    <section style="max-width: 1000px; margin: 0px auto; padding: 50px 24px;">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+        <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
+        <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">OUR DEVELOPMENT TEAM</span>
+      </div>
+      <p style="font-size: 1.06rem; color: rgb(168, 162, 154); max-width: 56ch; margin: 0px 0px 30px; line-height: 1.6;">Screen Translate is built by a small, dedicated team of experienced developers and AI specialists.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;">
+
+          <div style="padding: 26px 24px; border-radius: 18px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <h4 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.14rem; margin: 0px 0px 6px; color: rgb(244, 242, 239);">AURSAL Team</h4>
+            <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 125, 77); letter-spacing: 0.04em; margin-bottom: 14px;">LEAD DEVELOPER</div>
+            <p style="font-size: 0.94rem; line-height: 1.55; color: rgb(157, 152, 143); margin: 0px;">Specialized in Android app development, AI/ML technologies and user experience design.</p>
+          </div>
+
+          <div style="padding: 26px 24px; border-radius: 18px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <h4 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.14rem; margin: 0px 0px 6px; color: rgb(244, 242, 239);">AI Research Team</h4>
+            <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 125, 77); letter-spacing: 0.04em; margin-bottom: 14px;">AI SPECIALISTS</div>
+            <p style="font-size: 0.94rem; line-height: 1.55; color: rgb(157, 152, 143); margin: 0px;">Researching OCR technologies, language models and performance optimization.</p>
+          </div>
+
+          <div style="padding: 26px 24px; border-radius: 18px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+            <h4 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.14rem; margin: 0px 0px 6px; color: rgb(244, 242, 239);">Security Team</h4>
+            <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 125, 77); letter-spacing: 0.04em; margin-bottom: 14px;">SECURITY SPECIALISTS</div>
+            <p style="font-size: 0.94rem; line-height: 1.55; color: rgb(157, 152, 143); margin: 0px;">Working on user privacy, data protection and secure app architecture.</p>
+          </div>
+
+      </div>
+    </section>
+
+    <section style="max-width: 900px; margin: 0px auto; padding: 50px 24px 30px;">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px;">
+        <span style="width: 26px; height: 1px; background: rgb(55, 219, 200);"></span>
+        <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(124, 231, 216);">TECHNICAL EXCELLENCE</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <div>
+          <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.2rem; margin: 0px 0px 8px; color: rgb(244, 242, 239);">Advanced technology</h3>
+          <p style="font-size: 1.02rem; line-height: 1.7; color: rgb(168, 162, 154); margin: 0px;">The industry's fastest and most accurate OCR performance, through Google ML Kit and TensorFlow Lite GPU acceleration. Built to modern Android standards with Kotlin and Jetpack Compose.</p>
+        </div>
+        <div>
+          <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.2rem; margin: 0px 0px 8px; color: rgb(244, 242, 239);">Security first</h3>
+          <p style="font-size: 1.02rem; line-height: 1.7; color: rgb(168, 162, 154); margin: 0px;">Your data is protected by the local-processing option in ML Kit, sensitive-data filters, social media protection and careful use of the MediaProjection API.</p>
+        </div>
+        <div>
+          <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.2rem; margin: 0px 0px 8px; color: rgb(244, 242, 239);">Performance optimization</h3>
+          <p style="font-size: 1.02rem; line-height: 1.7; color: rgb(168, 162, 154); margin: 0px;">Optimized for the 16 KB page alignment in Android 15 &amp; 16. The March 2026 cleanup removed 5,800+ lines of unnecessary code — 40% faster startup.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="max-width: 1000px; margin: 0px auto; padding: 50px 24px 90px;">
+      <div style="position: relative; padding: clamp(40px, 6vw, 64px) 32px; border-radius: 26px; overflow: hidden; text-align: center; background: linear-gradient(145deg, rgba(255, 125, 77, 0.14), rgba(20, 20, 23, 0.5)); border: 1px solid rgba(255, 125, 77, 0.24);">
+        <div style="position: absolute; top: -120px; left: 50%; transform: translateX(-50%); width: 520px; height: 320px; background: radial-gradient(circle, rgba(255, 125, 77, 0.26), transparent 68%); filter: blur(20px); pointer-events: none;"></div>
+        <div style="position: relative; z-index: 1;">
+          <h2 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: clamp(1.7rem, 3.6vw, 2.6rem); letter-spacing: -0.025em; margin: 0px 0px 14px; color: rgb(246, 244, 241);">Give Screen Translate a try.</h2>
+          <p style="font-size: 1.06rem; color: rgb(201, 196, 188); margin: 0px 0px 30px;">Discover the easiest way past the language barrier.</p>
+          <a href="https://play.google.com/store/apps/details?id=com.esarikaya.screentranslate" target="_blank" style="display: inline-block; background: rgb(255, 125, 77); color: rgb(11, 11, 13); font-weight: 700; font-size: 16px; padding: 16px 34px; border-radius: 14px; box-shadow: rgba(255, 125, 77, 0.7) 0px 16px 40px -10px;">Get it on Google Play</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer style="position: relative; z-index: 1; border-top: 1px solid rgba(255, 255, 255, 0.07); background: rgb(10, 10, 12);">
+    <div style="max-width: 1200px; margin: 0px auto; padding: 52px 24px 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 14px;">
+          <img src="../logo.jpg" alt="Screen Translate" style="width: 32px; height: 32px; border-radius: 8px; object-fit: cover;">
+          <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 15px; color: rgb(244, 242, 239);">Screen Translate</span>
+        </div>
+        <p style="font-size: 13.5px; color: rgb(143, 138, 130); line-height: 1.6; max-width: 26ch; margin: 0px;">Real-time screen translation for Android.</p>
+      </div>
+      <div>
+        <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; color: rgb(111, 106, 99); margin-bottom: 16px;">Product</div>
+        <div style="display: flex; flex-direction: column; gap: 11px;">
+          <a href="index.html#modes" style="font-size: 14px; color: rgb(183, 178, 170);">Modes</a>
+          <a href="index.html#engines" style="font-size: 14px; color: rgb(183, 178, 170);">Engines</a>
+          <a href="index.html#features" style="font-size: 14px; color: rgb(183, 178, 170);">Features</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; color: rgb(111, 106, 99); margin-bottom: 16px;">Help</div>
+        <div style="display: flex; flex-direction: column; gap: 11px;">
+          <a href="how-to-use.html" style="font-size: 14px; color: rgb(183, 178, 170);">How to Use</a>
+          <a href="faq.html" style="font-size: 14px; color: rgb(183, 178, 170);">Help &amp; FAQ</a>
+          <a href="about.html" style="font-size: 14px; color: rgb(183, 178, 170);">About</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; color: rgb(111, 106, 99); margin-bottom: 16px;">Legal</div>
+        <div style="display: flex; flex-direction: column; gap: 11px;">
+          <a href="privacy-policy.html" style="font-size: 14px; color: rgb(183, 178, 170);">Privacy Policy</a>
+          <a href="terms.html" style="font-size: 14px; color: rgb(183, 178, 170);">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+    <div style="max-width: 1200px; margin: 0px auto; padding: 20px 24px 40px; border-top: 1px solid rgba(255, 255, 255, 0.06); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+      <span style="font-size: 12.5px; color: rgb(111, 106, 99);">© 2026 Screen Translate · Built by AURSAL.</span>
+      <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; color: rgb(111, 106, 99);">com.esarikaya.screentranslate</span>
+    </div>
+  </footer></div></div></div>
+</body>
+</html>

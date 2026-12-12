@@ -40,6 +40,199 @@
     #nav-toggle:checked ~ .mobile-menu-panel { display: none !important; }
   }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Screen Translate and how does it work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Screen Translate translates any text on your Android screen into another language in real time. The app:\n• reads the text using OCR (optical character recognition)\n• recognizes the text on your device with Google ML Kit (Pro adds the Cloud Vision and Azure cloud engines)\n• translates into 105 languages (9 translation engines)\n• runs as an overlay on top of any app"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which languages are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The language list has 105 languages, and the same list is used for the source and the target. You can search for a language by its English name or by its own name (for example “eesti”).\nSOURCE LANGUAGE: AUTO-DETECT\n• “Auto-detect” at the top of the source list works out the language of each text by itself — the best setting for chats that mix languages\nREADING THE SCREEN (OCR)\n• Free plan: Latin-alphabet languages (English, Turkish, Spanish, German, French, Indonesian and many more), plus Japanese in Manga mode\n• Pro: non-Latin scripts too, such as Chinese, Japanese, Korean, Arabic, Hindi, Russian and Thai (which scripts can be read depends on the engine)\n• Chat mode doesn't read the screen — it takes the message text directly — so it works in every language\nTARGET LANGUAGE\n• While your daily free minutes last you can translate into all 105 languages\n• When they run out, translation continues with ML Kit: if your selected language is one of ML Kit's 59 offline languages it keeps going, and the Latin-alphabet languages stay open for new picks\nOFFLINE\n• ML Kit translates 59 languages without an internet connection; each language pack is downloaded once"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the system requirements?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MINIMUM REQUIREMENTS\n• Android 7.0+ (API level 24)\n• 2 GB RAM recommended\n• An internet connection for translation (Gemini, DeepL, Claude, ChatGPT, Groq, Azure), or offline ML Kit\n• ARM64-v8a, ARMv7 or x86_64 architecture\nOptimized for Android 15 and Android 16, with 16 KB page alignment support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Manga mode and how do I use it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Manga mode is a translation mode built for manga and webtoon pages. It finds the speech balloons, reads the text inside them (including vertical Japanese) and translates the whole page in a single request; the translations are drawn over the balloons.\nHOW TO START IT\n• In the mode picker on the floating button, choose Manga\n• Set the source language to Japanese (Chinese and Korean need Pro) and the target language to your own\n• Open your manga app — the translation appears as soon as the page is shown, and refreshes as you scroll\n• On the free plan the minutes you spend translating are what counts; 10 minutes a day are free\nFor step-by-step instructions and screenshots, see How to Use › Manga mode ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Manga OCR? Does it support Chinese and Korean manga?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Manga OCRis an optional extra text-recognition engine, trained only on Japanese manga balloons and running entirely on your device. On vertical Japanese and the handwriting-like fonts used in manga it is far more accurate than the standard engines. When you pick it in Settings › OCR Settings › OCR Engine, a one-time ~119 MB download starts (Wi-Fi recommended); it does not increase the size of the app itself.\nWHICH LANGUAGES\n• Japanese manga: Manga OCR is recommended — the balloon text is read on your device; on the free plan the page never goes to the cloud, and with Pro, Azure finds where the balloons are\n• Chinese manhua / Korean webtoons: with Pro, Manga mode reads them with the standard engines (Azure OCR, Cloud Vision, ML Kit); Manga OCR does not support these languages and switches itself off when the page is not Japanese\n• Removing it: Settings › Privacy and Data › Clear Translation Cache removes the model from your device; you can download it again whenever you like\n• Requirements: Android 7.0+; 3–6 seconds per page on a mid-range phone\nManga OCR is based on the open-source manga-ocr model (Apache 2.0)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I scroll the page in Touch mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Touch the screen with two fingers to switch to scroll mode. That touch itself doesn't scroll; after it, scroll the page with one finger as usual.\n• 5 seconds after your last touch the screen is read again and word selection turns back on; if you don't want to wait, tap the floating button once\n• The floating button shows the state: a hand icon means word selection, vertical arrows mean scrolling, and a faded button means the screen is being read\n• In word selection, tap a word, draw across words or draw a frame around a paragraph\nFor step-by-step instructions and pictures, see How to Use › Touch mode."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Travel mode and how do I open it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Travel mode uses the camera instead of the screen: you photograph a menu, a sign, a ticket or a document; the text is translated on top of the photo and the AI adds a short context note (what a dish is, a brief description of a historic place). The context note is AI-generated and may be wrong.\n• On the home screen, tap the Travel Translate button (it is not in the mode picker)\n• Grant the camera permission, line the text up with the focus frame and press the shutter; to translate a photo already on your phone, tap the gallery button at the bottom right\n• You can change the target language from the language chip at the top, and share the result\n• It is a Pro feature; it can also be used while your daily free minutes last"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I download offline language packs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Step 1 — Settings → Offline Languages → Language Packs\n• Step 2 — find the language you want in the list (you can use the search box)\n• Step 3 — press Download and watch the progress\nEach language pack is about 30 MB. Downloading needs an internet connection, but once downloaded you can use it offline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many languages work offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ML Kit can translate 59 languages without an internet connection, including:\nEnglish, Turkish, Spanish, French, German, Italian, Portuguese, Russian, Arabic, Chinese, Japanese, Korean, Hindi, Georgian, Estonian, Welsh and more. The full list is in the app under Settings → Offline Languages → Language Packs.\nDownload these in advance for a full translation experience without an internet connection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the app free? Are there ads?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Free plan — 10 free Pro minutes every day: Groq, Gemini and DeepSeek translation, Travel mode, screenshot translation and the premium languages\n• Watch an ad for +10 minutes — up to twice a day\n• ML Kit is always free — it runs offline on your device, and translation continues with it when your minutes run out\n• Pro subscription — no ads and unlimited translation, plus DeepL, Claude, ChatGPT, Azure and Google Cloud translation and Cloud Vision and Azure text recognition\n• Google AdMob ads — they make the free plan possible; only Pro removes them\n• Personalized ads — you can turn them off in your device settings\n• Advertising ID — Google AdMob uses the device Advertising ID to serve ads\nNote: to turn off personalized ads, go to your device's Settings → Google → Ads and enable \"Opt out of Ads Personalisation\"."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are the 10 daily minutes counted?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It isn't a stopwatch: only the minutes in which a cloud translation happens are counted.\n• Example: one translation at 09:00, one at 14:00 and one at 22:00 = 3 minutes\n• Changing the language or opening the app doesn't use any minutes\n• Translating on your device with ML Kit doesn't use any minutes\n• Watching an ad adds 10 minutes, up to twice a day (up to 30 minutes a day in total)\n• Minutes reset every day at midnight UTC\n• You can see what's left on the home screen, shown as “Free Pro today: N min”\n• On the free plan you get at most one reminder a day: when your minutes are renewed, or before unused minutes reset. Turn it off in Settings → Mode & Capture → Minutes reminder"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens when my minutes run out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cloud translation stops, and translation continues on your device with ML Kit, without the internet.\n• A window opens once: you can watch an ad for 10 more minutes or switch to Pro\n• If a translation is running it is paused; press play to continue\n• If your selected language is one of ML Kit's offline languages, translation keeps going (it needs the language pack); meanwhile only Latin-alphabet languages can be newly picked from the list, and Auto-detect and the other languages open again when your minutes reset\n• Travel mode and screenshot translation use the cloud, so they work again once your minutes reset"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which permissions does the app ask for, and why?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "REQUIRED PERMISSIONS\n• Draw over other apps — required for the overlay interface\n• Screen capture — to read the screen content for OCR\n• Foreground service — so it can keep running in the background\n• Notifications — for the ongoing notification of the translation service, screenshot translation and, on the free plan, a daily minutes reminder (you can turn the reminder off in Settings)\n• Internet — for the translation APIs (optional)\n• Camera — only in Travel Mode, when you take a photo\n• Access to photos — only if you turn on Screenshot translation ; to read and translate the screenshot you just took. The image is not stored; on the free plan it is read on your device, and with Pro and a cloud OCR engine selected it is sent through our server to Google or Microsoft for text recognition\n• Accessibility — only for Chat Mode; optional, and switched off automatically when you close the app\nEvery permission is used only for the app's core functions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I download it from Google Play?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Open the Google Play Store\n• Search for \"Screen Translate\"\n• Press \"Install\"\n• Grant the required permissions\n• Open the app and follow the setup instructions"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I do on first setup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Download the app from Google Play\n• Tap Start; the first time, you are asked which mode you want to begin with (you can change it later from the floating button)\n• Grant the permissions it asks for: display over other apps and screen capture\n• Choose the source and target languages\n• Press play and see your first translation on screen"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is the screen permission asked every time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Android doesn't grant screen capture permanently; from Android 14 on, the permission is asked again for every session.\n• For your safety, Screen Translate also releases the capture when you pause and shuts it down completely when you close the app\n• That is why the system asks again each time you press play — just tap “Start”\n• If you switch to another app while the permission window is open, it counts as not granted; press play again"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The app isn't working — what should I do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Make sure the required permissions have been granted\n• Check that your Android version is 7.0 or above\n• Close the app completely and open it again\n• Restart your device\n• Check for updates in the Play Store\n• If the problem persists, uninstall and reinstall the app"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "OCR isn't recognizing the text correctly",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Increase the screen brightness\n• Make sure the text is sharp and large enough\n• Check that the correct source language is selected\n• Prefer simple fonts over decorative ones\n• Use plain text rather than handwriting"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The translation quality is poor",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Make sure your internet connection is stable\n• Check that the source text was recognized correctly\n• Select the correct source and target languages\n• Short, simple sentences translate better\n• Double-check technical terms yourself"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The app uses too much battery",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Turn the overlay off when you are not using it\n• Stop the background service\n• Use Touch mode instead of continuous scanning: it translates only the text you select\n• Disable notifications you don't need\n• To close the app completely, tap the X on the control panel"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My banking app says to turn off screen recording",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Some banking and payment apps won't let you sign in while screen capture is active. It is a security measure of those apps.\n• Pause the translation before you open the banking app — pausing releases the screen capture\n• If the warning stays, close Screen Translate with the X on the control panel, or swipe it away from your recent apps\n• Chat mode doesn't use screen capture; when you close the app, the accessibility permission is switched off too (some banking apps also warn about active accessibility services)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my data safe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• OCR processing — ML Kit and Manga OCR run on your device; Cloud Vision / Azure OCR run in the cloud\n• Translation options — ML Kit (100% local) · Groq, Gemini, DeepSeek (cloud, with the daily free minutes) · DeepL, Claude, ChatGPT, Azure, Google Cloud (cloud, Pro)\n• Translated text is never stored — what you translate is never recorded, only processed in the moment\n• AdMob data collection — Google AdMob collects the Advertising ID and technical data to serve ads\n• Sensitive data filtering — credit card numbers, phone numbers and similar data are filtered automatically\n• AES-256 encryption — purchase details and screen-capture permission data are stored encrypted on the device\n• GDPR and KVKK compliant\nA tip for privacy: for the highest level of privacy, use the ML Kit OCR + ML Kit offline translation combination. That setup runs entirely offline and no data leaves your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is an internet connection needed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Whether you need the internet depends on the OCR and translation engines you choose:\n• ML Kit OCR — works entirely offline\n• Cloud Vision / Azure OCR — requires internet (Pro)\n• ML Kit translation — offline (59 languages)\n• Groq, Gemini and the other cloud translation engines — require internet\n• No translated text is ever stored"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 <div id="dc-root"><div class="sc-host"><div style="position: relative; background: rgb(11, 11, 13); color: rgb(244, 242, 239); font-family: &quot;Instrument Sans&quot;, sans-serif; overflow-x: hidden; min-height: 100vh;">
@@ -124,9 +317,9 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>reads the text using OCR (optical character recognition)</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>processes it quickly with Google ML Kit and TensorFlow GPU</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>recognizes the text on your device with Google ML Kit (Pro adds the Cloud Vision and Azure cloud engines)</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>translates into 50+ languages (9 powerful translation engines)</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>translates into 105 languages (9 translation engines)</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>runs as an overlay on top of any app</span></div>
                         
@@ -137,58 +330,33 @@
               </div>
             </div>
           
-            <div style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+            <div id="languages" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
               <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
                 <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Which languages are supported?</span>
                 <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
               </button>
               <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
                 <div style="padding: 0px 22px 22px;">
-                  
-                    
-                      <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">OCR SOURCE LANGUAGES (50)</div>
-                    
-                    
-                    
-                  
-                    
-                    
-                    
-                      <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>English, Spanish, French, German, Italian, Portuguese</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Turkish, Chinese, Japanese, Korean, Arabic, Hindi, Russian</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Thai, Vietnamese, Indonesian, Bengali, Persian, Urdu, Tamil</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Czech, Danish, Finnish, Norwegian, Bulgarian, Croatian, Slovak and more</span></div>
-                        
-                      </div>
-                    
-                  
-                    
-                      <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">TRANSLATION TARGET LANGUAGES (50+)</div>
-                    
-                    
-                    
-                  
-                    
-                    
-                    
-                      <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>All OCR languages + Arabic, Bengali, Dutch, Greek</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Hindi, Hungarian, Hebrew, Indonesian, Malay, Persian</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Polish, Romanian, Russian, Swedish, Swahili, Tamil</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Thai, Ukrainian, Urdu, Vietnamese and more</span></div>
-                        
-                      </div>
-                    
-                  
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">The language list has 105 languages, and the same list is used for the source and the target. You can search for a language by its English name or by its own name (for example “eesti”).</p>
+                  <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">SOURCE LANGUAGE: AUTO-DETECT</div>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>“Auto-detect” at the top of the source list works out the language of each text by itself — the best setting for chats that mix languages</span></div>
+                  </div>
+                  <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">READING THE SCREEN (OCR)</div>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Free plan: Latin-alphabet languages (English, Turkish, Spanish, German, French, Indonesian and many more), plus Japanese in Manga mode</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Pro: non-Latin scripts too, such as Chinese, Japanese, Korean, Arabic, Hindi, Russian and Thai (which scripts can be read depends on the engine)</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Chat mode doesn't read the screen — it takes the message text directly — so it works in every language</span></div>
+                  </div>
+                  <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">TARGET LANGUAGE</div>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>While your daily free minutes last you can translate into all 105 languages</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>When they run out, translation continues with ML Kit: if your selected language is one of ML Kit's 59 offline languages it keeps going, and the Latin-alphabet languages stay open for new picks</span></div>
+                  </div>
+                  <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">OFFLINE</div>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>ML Kit translates 59 languages without an internet connection; each language pack is downloaded once</span></div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -240,11 +408,11 @@
               </button>
               <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
                 <div style="padding: 0px 22px 22px;">
-                    <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Manga mode (new in v4.2) is a translation mode built for manga and webtoon pages. It finds the speech balloons, reads the text inside them (including vertical Japanese) and translates the whole page in a single request; the translations are drawn over the balloons.</p>
+                    <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Manga mode is a translation mode built for manga and webtoon pages. It finds the speech balloons, reads the text inside them (including vertical Japanese) and translates the whole page in a single request; the translations are drawn over the balloons.</p>
                     <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">HOW TO START IT</div>
                     <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>In the mode picker on the floating button, choose <strong style="color: rgb(244, 242, 239);">Manga</strong></span></div>
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Set the source language to Japanese / Chinese / Korean and the target language to your own</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Set the source language to Japanese (Chinese and Korean need Pro) and the target language to your own</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Open your manga app — the translation appears as soon as the page is shown, and refreshes as you scroll</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>On the free plan the minutes you spend translating are what counts; 10 minutes a day are free</span></div>
                     </div>
@@ -263,12 +431,29 @@
                     <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;"><strong style="color: rgb(244, 242, 239);">Manga OCR</strong>is an optional extra text-recognition engine, trained only on Japanese manga balloons and running entirely on your device. On vertical Japanese and the handwriting-like fonts used in manga it is far more accurate than the standard engines. When you pick it in Settings › OCR Settings › OCR Engine, a one-time ~119 MB download starts (Wi-Fi recommended); it does not increase the size of the app itself.</p>
                     <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">WHICH LANGUAGES</div>
                     <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Japanese manga:</strong> Manga OCR is recommended — the balloon text is read on your device and never sent to the cloud</span></div>
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Chinese manhua / Korean webtoons:</strong> Manga mode works with the standard engines (ML Kit, Azure OCR, Cloud Vision); Manga OCR does not support these languages and switches itself off when the page is not Japanese</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Japanese manga:</strong> Manga OCR is recommended — the balloon text is read on your device; on the free plan the page never goes to the cloud, and with Pro, Azure finds where the balloons are</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Chinese manhua / Korean webtoons:</strong> with Pro, Manga mode reads them with the standard engines (Azure OCR, Cloud Vision, ML Kit); Manga OCR does not support these languages and switches itself off when the page is not Japanese</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Removing it:</strong> Settings › Privacy and Data › Clear Translation Cache removes the model from your device; you can download it again whenever you like</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Requirements:</strong> Android 7.0+; 3–6 seconds per page on a mid-range phone</span></div>
                     </div>
                     <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Manga OCR is based on the open-source <em>manga-ocr</em> model (Apache 2.0).</p>
+                </div>
+              </div>
+            </div>
+            <div id="touch-scroll" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">How do I scroll the page in Touch mode?</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Touch the screen with two fingers to switch to scroll mode. That touch itself doesn't scroll; after it, scroll the page with one finger as usual.</p>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>5 seconds after your last touch the screen is read again and word selection turns back on; if you don't want to wait, tap the floating button once</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>The floating button shows the state: a hand icon means word selection, vertical arrows mean scrolling, and a faded button means the screen is being read</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>In word selection, tap a word, draw across words or draw a frame around a paragraph</span></div>
+                  </div>
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">For step-by-step instructions and pictures, see <a href="how-to-use.html#touch" style="color: rgb(255, 125, 77);">How to Use › Touch mode</a>.</p>
                 </div>
               </div>
             </div>
@@ -282,7 +467,7 @@
                 <div style="padding: 0px 22px 22px;">
                     <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Travel mode uses the <strong style="color: rgb(244, 242, 239);">camera</strong> instead of the screen: you photograph a menu, a sign, a ticket or a document; the text is translated on top of the photo and the AI adds a short context note (what a dish is, a brief description of a historic place). The context note is AI-generated and may be wrong.</p>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>On the home screen, tap the <strong style="color: rgb(244, 242, 239);">Travel Translate</strong> button (it is not in the mode picker)</span></div>
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Grant the camera permission, line the text up with the focus frame and press the shutter</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Grant the camera permission, line the text up with the focus frame and press the shutter; to translate a photo already on your phone, tap the gallery button at the bottom right</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>You can change the target language from the language chip at the top, and share the result</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>It is a Pro feature; it can also be used while your daily free minutes last</span></div>
                 </div>
@@ -313,7 +498,7 @@
                   
                     
                     
-                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Each language pack is about 10 MB. Downloading needs an internet connection, but once downloaded you can use it offline.</p>
+                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Each language pack is about 30 MB. Downloading needs an internet connection, but once downloaded you can use it offline.</p>
                     
                     
                   
@@ -328,29 +513,79 @@
               </button>
               <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
                 <div style="padding: 0px 22px 22px;">
-                  
-                    
-                    
-                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">28 languages are available for offline ML Kit translation:</p>
-                    
-                    
-                  
-                    
-                    
-                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">English, Turkish, Spanish, French, German, Italian, Portuguese, Russian, Chinese, Japanese, Korean, Arabic, Hindi, Dutch, Polish, Swedish, Norwegian, Danish, Finnish, Czech, Ukrainian, Greek, Hebrew, Thai, Vietnamese, Indonesian, Malay, Persian.</p>
-                    
-                    
-                  
-                    
-                    
-                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Download these in advance for a full translation experience without an internet connection.</p>
-                    
-                    
-                  
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">ML Kit can translate 59 languages without an internet connection, including:</p>
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">English, Turkish, Spanish, French, German, Italian, Portuguese, Russian, Arabic, Chinese, Japanese, Korean, Hindi, Georgian, Estonian, Welsh and more. The full list is in the app under Settings → Offline Languages → Language Packs.</p>
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Download these in advance for a full translation experience without an internet connection.</p>
                 </div>
               </div>
             </div>
           
+        </div>
+      </section>
+
+      <section style="max-width: 900px; margin: 0px auto; padding: 34px 24px 6px;">
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 18px;">
+          <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
+          <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">FREE PLAN AND MINUTES</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+            <div id="free" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Is the app free? Are there ads?</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Free plan — 10 free Pro minutes every day: Groq, Gemini and DeepSeek translation, Travel mode, screenshot translation and the premium languages</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Watch an ad for +10 minutes — up to twice a day</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>ML Kit is always free — it runs offline on your device, and translation continues with it when your minutes run out</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Pro subscription — no ads and unlimited translation, plus DeepL, Claude, ChatGPT, Azure and Google Cloud translation and Cloud Vision and Azure text recognition</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Google AdMob ads — they make the free plan possible; only Pro removes them</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Personalized ads — you can turn them off in your device settings</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Advertising ID — Google AdMob uses the device Advertising ID to serve ads</span></div>
+                  </div>
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Note: to turn off personalized ads, go to your device's Settings → Google → Ads and enable "Opt out of Ads Personalisation".</p>
+                </div>
+              </div>
+            </div>
+            <div id="minutes" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">How are the 10 daily minutes counted?</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">It isn't a stopwatch: only the minutes in which a cloud translation happens are counted.</p>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Example: one translation at 09:00, one at 14:00 and one at 22:00 = 3 minutes</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Changing the language or opening the app doesn't use any minutes</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Translating on your device with ML Kit doesn't use any minutes</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Watching an ad adds 10 minutes, up to twice a day (up to 30 minutes a day in total)</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Minutes reset every day at midnight UTC</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>You can see what's left on the home screen, shown as “Free Pro today: N min”</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>On the free plan you get at most one reminder a day: when your minutes are renewed, or before unused minutes reset. Turn it off in Settings → Mode &amp; Capture → Minutes reminder</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="minutes-out" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">What happens when my minutes run out?</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Cloud translation stops, and translation continues on your device with ML Kit, without the internet.</p>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>A window opens once: you can watch an ad for 10 more minutes or switch to Pro</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>If a translation is running it is paused; press play to continue</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>If your selected language is one of ML Kit's offline languages, translation keeps going (it needs the language pack); meanwhile only Latin-alphabet languages can be newly picked from the list, and Auto-detect and the other languages open again when your minutes reset</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Travel mode and screenshot translation use the cloud, so they work again once your minutes reset</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
         </div>
       </section>
     
@@ -386,15 +621,15 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Foreground service — so it can keep running in the background</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Notifications — to keep you informed</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Notifications — for the ongoing notification of the translation service, screenshot translation and, on the free plan, a daily minutes reminder (you can turn the reminder off in Settings)</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Internet — for the translation APIs (optional)</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Camera — only in Travel Mode, when you take a photo</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Access to photos — only if you turn on <em>Screenshot translation</em> ; to read and translate the screenshot you just took. No image is ever uploaded or stored</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Access to photos — only if you turn on <em>Screenshot translation</em> ; to read and translate the screenshot you just took. The image is not stored; on the free plan it is read on your device, and with Pro and a cloud OCR engine selected it is sent through our server to Google or Microsoft for text recognition</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Accessibility — only for Chat Mode; optional, and you can switch it off</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Accessibility — only for Chat Mode; optional, and switched off automatically when you close the app</span></div>
                         
                       </div>
                     
@@ -446,29 +681,33 @@
               </button>
               <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
                 <div style="padding: 0px 22px 22px;">
-                  
-                    
-                    
-                    
-                      <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Download the app from Google Play</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Grant the required permissions on first launch</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Choose your source and target languages</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Configure the overlay settings</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Run a test translation to confirm it works</span></div>
-                        
-                      </div>
-                    
-                  
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Download the app from Google Play</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Tap Start; the first time, you are asked which mode you want to begin with (you can change it later from the floating button)</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Grant the permissions it asks for: display over other apps and screen capture</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Choose the source and target languages</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Press play and see your first translation on screen</span></div>
+                  </div>
                 </div>
               </div>
             </div>
           
+                    <div id="screen-permission" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Why is the screen permission asked every time?</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Android doesn't grant screen capture permanently; from Android 14 on, the permission is asked again for every session.</p>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>For your safety, Screen Translate also releases the capture when you pause and shuts it down completely when you close the app</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>That is why the system asks again each time you press play — just tap “Start”</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>If you switch to another app while the permission window is open, it counts as not granted; press play again</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
         </div>
       </section>
     
@@ -588,11 +827,11 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Stop the background service</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Switch GPU acceleration off when you don't need it</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Use Touch mode instead of continuous scanning: it translates only the text you select</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Disable notifications you don't need</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Exit from the settings to close the app completely</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>To close the app completely, tap the X on the control panel</span></div>
                         
                       </div>
                     
@@ -601,6 +840,22 @@
               </div>
             </div>
           
+                    <div id="banking" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">My banking app says to turn off screen recording</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Some banking and payment apps won't let you sign in while screen capture is active. It is a security measure of those apps.</p>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Pause the translation before you open the banking app — pausing releases the screen capture</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>If the warning stays, close Screen Translate with the X on the control panel, or swipe it away from your recent apps</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Chat mode doesn't use screen capture; when you close the app, the accessibility permission is switched off too (some banking apps also warn about active accessibility services)</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
         </div>
       </section>
     
@@ -626,7 +881,7 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>OCR processing — ML Kit and Manga OCR run on your device; Cloud Vision / Azure OCR run in the cloud</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Translation options — ML Kit (100% local), Gemini · DeepL · Claude · ChatGPT · Groq · Azure (cloud, Pro)</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Translation options — ML Kit (100% local) · Groq, Gemini, DeepSeek (cloud, with the daily free minutes) · DeepL, Claude, ChatGPT, Azure, Google Cloud (cloud, Pro)</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Translated text is never stored — what you translate is never recorded, only processed in the moment</span></div>
                         
@@ -634,7 +889,7 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Sensitive data filtering — credit card numbers, phone numbers and similar data are filtered automatically</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>AES-256 encryption — local settings and preferences are encrypted</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>AES-256 encryption — purchase details and screen-capture permission data are stored encrypted on the device</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>GDPR and KVKK compliant</span></div>
                         
@@ -672,11 +927,11 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>ML Kit OCR — works entirely offline</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Cloud Vision OCR — requires internet (50 languages)</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Cloud Vision / Azure OCR — requires internet (Pro)</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>ML Kit translation — offline (28 languages)</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>ML Kit translation — offline (59 languages)</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Gemini / Google Cloud translation — requires internet</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Groq, Gemini and the other cloud translation engines — require internet</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>No translated text is ever stored</span></div>
                         
@@ -687,39 +942,6 @@
               </div>
             </div>
           
-            <div style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
-              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
-                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Is the app free? Are there ads?</span>
-                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
-              </button>
-              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
-                <div style="padding: 0px 22px 22px;">
-                  
-                    
-                    
-                    
-                      <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>100% free — the app itself costs nothing</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Google AdMob ads — used so the service can stay free</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Personalized ads — you can switch these off in the settings if you prefer</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Advertising ID — Google AdMob uses the device Advertising ID to serve ads</span></div>
-                        
-                      </div>
-                    
-                  
-                    
-                    
-                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Note: to turn off personalized ads, go to your device's Settings → Google → Ads and enable "Opt out of Ads Personalisation".</p>
-                    
-                    
-                  
-                </div>
-              </div>
-            </div>
           
         </div>
       </section>
@@ -752,8 +974,8 @@
         
           <div style="padding: 22px 20px; border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
             <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; color: rgb(124, 231, 216); letter-spacing: 0.05em; margin-bottom: 10px;">PERFORMANCE</div>
-            <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 6px;">GPU acceleration</div>
-            <div style="font-size: 0.9rem; line-height: 1.5; color: rgb(143, 138, 130);">Low latency, measured in milliseconds</div>
+            <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 6px;">On-device OCR</div>
+            <div style="font-size: 0.9rem; line-height: 1.5; color: rgb(143, 138, 130);">Game mode is designed not to lower your frame rate</div>
           </div>
         
       </div>
@@ -818,6 +1040,13 @@
       icon.style.transform = open ? 'rotate(0deg)' : 'rotate(45deg)';
     });
   });
+  function openFromHash() {
+    var target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    var panel = target && target.querySelector('button + div[style*="max-height"]');
+    if (panel && panel.style.maxHeight === '0px') panel.previousElementSibling.click();
+  }
+  openFromHash();
+  window.addEventListener('hashchange', openFromHash);
 </script>
 </body>
 </html>

@@ -40,6 +40,199 @@
     #nav-toggle:checked ~ .mobile-menu-panel { display: none !important; }
   }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "tr",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Screen Translate nedir ve nasıl çalışır?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Screen Translate, Android cihazınızın ekranındaki herhangi bir metni gerçek zamanlı olarak farklı dillere çeviren bir uygulamadır. Uygulama:\n• OCR (Optik Karakter Tanıma) teknolojisi ile metni okur\n• Metni Google ML Kit ile cihazında tanır (Pro'da Cloud Vision ve Azure bulut motorları da var)\n• 105 dilde çeviri sağlar (9 çeviri motoru)\n• Herhangi bir uygulama üzerinde overlay olarak çalışır"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hangi dilleri destekliyor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dil listesinde 105 dil var; aynı liste kaynak ve hedef için geçerli. Bir dili Türkçe ya da İngilizce adıyla veya kendi dilindeki adıyla (ör. “eesti”) aratabilirsiniz.\nKAYNAK DİL: OTOMATİK ALGILA\n• Kaynak listesinin başındaki “Otomatik algıla” her metnin dilini kendisi bulur; birden çok dilin karıştığı sohbetler için en doğru ayar budur\nEKRANDAN OKUMA (OCR)\n• Ücretsiz planda: Latin alfabeli diller (Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Endonezce ve diğerleri); Manga modunda Japonca da\n• Pro'da: Çince, Japonca, Korece, Arapça, Hintçe, Rusça, Tayca gibi Latin dışı alfabeler de (hangi alfabelerin okunduğu motora göre değişir)\n• Sohbet modu ekranı okumaz, mesaj metnini doğrudan alır; bu yüzden her dilde çalışır\nHEDEF DİL\n• Günlük ücretsiz dakikalar sürerken 105 dilin hepsine çevirebilirsiniz\n• Dakikalar bitince çeviri ML Kit ile sürer: seçili diliniz ML Kit'in 59 çevrimdışı dilindense devam eder; listeden yeni seçim için Latin alfabeli diller açık kalır\nÇEVRİMDIŞI\n• ML Kit ile 59 dil internetsiz çevrilir; her dilin paketi bir kez indirilir"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sistem gereksinimleri nelerdir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MİNİMUM GEREKSİNİMLER\n• Android 7.0+ (API seviye 24)\n• 2GB RAM önerilir\n• Çeviri için internet bağlantısı (Gemini, DeepL, Claude, ChatGPT, Groq, Azure) veya çevrimdışı ML Kit\n• ARM64-v8a, ARMv7 veya x86_64 mimari\nOptimize edildi: Android 15 ve Android 16, 16KB sayfa hizalama desteği."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Manga modu nedir ve nasıl kullanılır?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Manga modu, manga ve webtoon sayfaları için tasarlanmış özel bir çeviri modudur. Konuşma balonlarını bulur, balon içindeki metni (dikey Japonca dahil) okur ve tüm sayfayı tek istekte çevirir; çeviriler balonların üzerine bindirilir.\nNASIL BAŞLATILIR\n• Kayan butonun mod seçicisinden Manga'yı seçin\n• Kaynak dili Japonca (Çince ve Korece Pro'da), hedef dili kendi dilinize ayarlayın\n• Manga uygulamanızı açın — sayfa göründüğünde çeviri otomatik gelir, kaydırınca yenilenir\n• Ücretsiz kullanımda çeviri yaptığınız dakikalar sayılır; günde 10 dakika ücretsizdir\nAdım adım anlatım ve ekran görüntüleri için Nasıl Kullanılır › Manga modu sayfasına bakın."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Manga OCR nedir? Çince ve Korece mangaları destekliyor mu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Manga OCR, yalnızca Japonca manga balonları için eğitilmiş, isteğe bağlı ve tamamen cihaz içinde çalışan ek bir metin tanıma motorudur. Dikey Japonca ve el yazısına benzeyen manga fontlarında standart motorlardan çok daha isabetlidir. Ayarlar › OCR Ayarları › OCR Motoru listesinden seçildiğinde tek seferlik ~119 MB indirilir (Wi-Fi önerilir); uygulamanın kendi boyutunu artırmaz.\nHANGİ DİLLER\n• Japonca manga: Manga OCR önerilir — balon metni cihazda okunur; ücretsiz planda sayfa buluta hiç gitmez, Pro'da balonların yeri Azure ile bulunur\n• Çince manhua / Korece webtoon: Pro'da Manga modu bunları standart motorlarla (Azure OCR, Cloud Vision, ML Kit) okur; Manga OCR bu dilleri desteklemez ve sayfa Japonca değilse otomatik devre dışı kalır\n• Silme: Ayarlar › Gizlilik ve Veri › Çeviri Önbelleğini Temizle modeli cihazdan kaldırır; dilediğinizde yeniden indirebilirsiniz\n• Gereksinim: Android 7.0+; orta seviye bir telefonda sayfa başına 3–6 saniye\nManga OCR, açık kaynaklı manga-ocr modeline dayanır (Apache 2.0)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dokunma modunda sayfayı nasıl kaydırırım?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ekrana iki parmakla dokunun: kaydırma kipine geçilir. Bu dokunuş sayfayı kaydırmaz; ardından sayfayı tek parmakla her zamanki gibi kaydırın.\n• Son dokunuşunuzdan 5 saniye sonra ekran yeniden okunur ve kelime seçimi açılır; beklemek istemezseniz yüzen düğmeye bir kez dokunun\n• Yüzen düğme durumu gösterir: el simgesi kelime seçimi, dikey oklar kaydırma, soluk düğme ekranın okunduğu anlamına gelir\n• Kelime seçiminde kelimeye dokunun, kelimelerin üstünden çizin ya da bir paragrafın etrafına çerçeve çizin\nAyrıntılar ve görseller için Nasıl Kullanılır › Dokunma modu sayfasına bakın."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Seyahat modu nedir ve nasıl açılır?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Seyahat modu, ekran yerine kamerayı kullanır: menü, tabela, bilet veya belgenin fotoğrafını çekersiniz; metin fotoğrafın üzerine çevrilir ve yapay zeka kısa bir bağlam notu ekler (ör. yemeğin ne olduğu, tarihi bir yerin kısa açıklaması). Bağlam notu AI üretimidir ve hatalı olabilir.\n• Ana ekrandaki Seyahat Çeviri butonuna dokunun (mod seçicide yer almaz)\n• Kamera iznini verin, odak çerçevesine hizalayıp deklanşöre basın; telefondaki bir fotoğraf için sağ alttaki galeri düğmesine dokunun\n• Hedef dili üstteki dil çipinden değiştirebilir, sonucu paylaşabilirsiniz\n• Pro özelliktir; günlük ücretsiz dakikalarınız sürerken de kullanılabilir"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Offline dil paketlerini nasıl indiririm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Adım 1 — Ayarlar → Çevrimdışı Diller → Dil Paketleri\n• Adım 2 — İndirmek istediğiniz dili listeden bulun (arama kutusunu kullanabilirsiniz)\n• Adım 3 — İndir butonuna basın ve ilerlemeyi takip edin\nHer dil paketi yaklaşık 30 MB. İndirme için internet bağlantısı gerekir, ancak indirdikten sonra çevrimdışı kullanabilirsiniz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kaç dil offline kullanılabilir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ML Kit ile 59 dil internetsiz çevrilebilir; aralarında:\nTürkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Rusça, Arapça, Çince, Japonca, Korece, Hintçe, Gürcüce, Estonca, Galce ve daha fazlası. Tam liste uygulamada Ayarlar → Çevrimdışı Diller → Dil Paketleri'nde.\nİnternet bağlantısı olmadan tam çeviri deneyimi için bu dilleri önceden indirin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Uygulama ücretsiz mi? Reklamlar var mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Ücretsiz plan — her gün 10 dakika ücretsiz Pro: Groq, Gemini ve DeepSeek çevirisi, Seyahat modu, ekran görüntüsü çevirisi ve premium diller\n• Reklam izleyerek +10 dakika — günde en fazla 2 kez\n• ML Kit her zaman ücretsiz — cihazda, çevrimdışı çalışır; dakikalar bitince çeviri onunla sürer\n• Pro abonelik — reklamsız, sınırsız çeviri; DeepL, Claude, ChatGPT, Azure ve Google Cloud çevirisi ile Cloud Vision ve Azure metin tanıma\n• Google AdMob reklamları — ücretsiz planı mümkün kılar; reklamları yalnızca Pro kaldırır\n• Kişiselleştirilmiş reklamlar — cihazınızın ayarlarından kapatabilirsiniz\n• Reklam ID — Google AdMob, reklam gösterimi için cihaz Reklam ID'si kullanır\nNot: Kişiselleştirilmiş reklamları devre dışı bırakmak için cihazınızın Ayarlar → Google → Reklamlar bölümünden \"Reklam kişiselleştirmeyi devre dışı bırak\" seçeneğini aktifleştirebilirsiniz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Günlük 10 dakika nasıl sayılıyor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Süre kronometre gibi akmaz: yalnızca bulut çevirisi yapılan dakikalar sayılır.\n• Örnek: 09:00'da, 14:00'te ve 22:00'de birer çeviri = 3 dakika\n• Dil değiştirmek ya da uygulamayı açmak dakika harcamaz\n• ML Kit ile cihazda yapılan çeviri dakika harcamaz\n• Reklam izleyerek 10 dakika eklenir; günde en fazla 2 kez (günde toplam 30 dakikaya kadar)\n• Dakikalar her gün UTC gece yarısı yenilenir (Türkiye saatiyle 03:00)\n• Kalan dakikanız ana ekranda “Bugün ücretsiz Pro: N dk” olarak görünür\n• Ücretsiz planda günde en fazla bir hatırlatma gelir: dakikalarınız yenilendiğinde ya da kullanılmayan dakikalarınız sıfırlanmadan önce. Ayarlar → Mod ve Yakalama → Dakika hatırlatıcısı'ndan kapatabilirsiniz"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dakikam bitince ne olur?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bulut çevirisi durur; çeviri cihazdaki ML Kit ile, internetsiz sürer.\n• Bir kez pencere açılır: reklam izleyip 10 dakika daha alabilir ya da Pro'ya geçebilirsiniz\n• Çeviri sürüyorsa duraklatılır; devam etmek için oynat'a basın\n• Seçili diliniz ML Kit'in çevrimdışı dillerindense çeviri sürer (dil paketi gerekir); bu sırada listeden yalnız Latin alfabeli diller yeni seçilebilir, Otomatik algıla ve diğer diller dakikalar yenilenince yeniden açılır\n• Seyahat modu ve ekran görüntüsü çevirisi bulut kullandığı için dakikalar yenilenince yeniden çalışır"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Uygulama hangi izinleri istiyor ve neden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GEREKLİ İZİNLER\n• Diğer uygulamaların üzerine çizim — overlay arayüzü için gerekli\n• Ekran yakalama — OCR için ekran içeriğini okumak\n• Ön plan hizmeti — arka planda sürekli çalışabilmek için\n• Bildirimler — çeviri servisinin kalıcı bildirimi, ekran görüntüsü çevirisi ve ücretsiz planda günlük dakika hatırlatıcısı için (hatırlatıcı Ayarlar'dan kapatılabilir)\n• İnternet — çeviri API'leri için (isteğe bağlı)\n• Kamera — yalnızca Seyahat Modu'nda, siz fotoğraf çektiğinizde\n• Fotoğraflara erişim — yalnızca Ekran görüntüsü çevirisi ayarını açarsanız; yeni çektiğiniz ekran görüntüsünü okuyup çevirmek için. Görsel saklanmaz; ücretsiz planda cihazda okunur, Pro'da bulut OCR seçiliyse metin tanıma için sunucumuz üzerinden Google'a ya da Microsoft'a gönderilir\n• Erişilebilirlik — yalnızca Sohbet Modu için; isteğe bağlıdır ve uygulamayı kapattığınızda kendiliğinden kapanır\nTüm izinler yalnızca uygulamanın temel işlevleri için kullanılır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Google Play'den nasıl indirebilirim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Google Play Store'u açın\n• \"Screen Translate\" aratın\n• \"Yükle\" butonuna basın\n• Gerekli izinleri verin\n• Uygulamayı açın ve kurulum talimatlarını takip edin"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "İlk kurulumda ne yapmalıyım?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Uygulamayı Google Play'den indirin\n• Başlat'a dokunun; ilk seferde hangi modla başlamak istediğiniz sorulur (modu sonradan yüzen düğmeden değiştirebilirsiniz)\n• İstenen izinleri verin: diğer uygulamaların üzerinde gösterme ve ekran yakalama\n• Kaynak ve hedef dili seçin\n• Oynat'a basın ve ilk çeviriyi ekranda görün"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ekran izni neden her başlatışta soruluyor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Android ekran yakalama iznini kalıcı vermez; Android 14 ve sonrasında izin her oturum için yeniden istenir.\n• Screen Translate de güvenliğiniz için yakalamayı duraklattığınızda bırakır, uygulamayı kapattığınızda tamamen kapatır\n• Bu yüzden oynat'a her bastığınızda sistem izni yeniden sorar; “Başlat”a dokunmanız yeterli\n• İzin penceresi açıkken başka bir uygulamaya geçerseniz izin verilmemiş sayılır; oynat'a yeniden basın"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Uygulama çalışmıyor, ne yapmalıyım?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Gerekli izinlerin verildiğinden emin olun\n• Android sürümünüzün 7.0 veya üzeri olduğunu kontrol edin\n• Uygulamayı tamamen kapatıp yeniden açın\n• Cihazınızı yeniden başlatın\n• Play Store'dan güncellemeleri kontrol edin\n• Sorun devam ederse uygulamayı kaldırıp yeniden yükleyin"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "OCR metni doğru tanımıyor",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Ekran parlaklığını artırın\n• Metnin net ve büyük olduğundan emin olun\n• Doğru kaynak dili seçildiğini kontrol edin\n• Karmaşık fontlar yerine basit fontları tercih edin\n• El yazısı yerine düz metin kullanın"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Çeviri kalitesi düşük",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• İnternet bağlantınızın stabil olduğundan emin olun\n• Kaynak metnin doğru tanındığını kontrol edin\n• Doğru kaynak ve hedef dilleri seçin\n• Kısa ve basit cümleler daha iyi çevrilir\n• Teknik terimler için manuel kontrol yapın"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Uygulama çok pil tüketiyor",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• Kullanmadığınızda overlay'i kapatın\n• Arka plan hizmetini durdurun\n• Sürekli tarama yerine Dokunma modunu kullanın: yalnız seçtiğiniz metni çevirir\n• Gereksiz bildirimleri devre dışı bırakın\n• Uygulamayı tamamen kapatmak için kontrol panelindeki X'e dokunun"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Banka uygulamam “ekran kaydını kapatın” diyor",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bazı banka ve ödeme uygulamaları, ekran yakalama açıkken girişe izin vermez. Bu, o uygulamaların güvenlik önlemidir.\n• Banka uygulamasını açmadan önce çeviriyi duraklatın: duraklatınca ekran yakalama bırakılır\n• Uyarı sürerse Screen Translate'i kontrol panelindeki X ile kapatın ya da son uygulamalardan kaydırın\n• Sohbet modu ekran yakalama kullanmaz; uygulamayı kapattığınızda erişilebilirlik izni de kapanır (bazı banka uygulamaları açık erişilebilirlik hizmetleri için de uyarır)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Verilerim güvende mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "• OCR İşleme — ML Kit ve Manga OCR cihazda, Cloud Vision / Azure OCR bulutta çalışır\n• Çeviri Seçenekleri — ML Kit (%100 yerel) · Groq, Gemini, DeepSeek (bulut, günlük ücretsiz dakikalarla) · DeepL, Claude, ChatGPT, Azure, Google Cloud (bulut, Pro)\n• Çeviri Metinleri Saklanmaz — çevirdiğiniz metinler hiçbir zaman kayıt altına alınmaz, sadece anlık işlenir\n• AdMob Veri Toplama — Google AdMob, reklam gösterimi için Reklam ID ve teknik veriler toplar\n• Hassas Veri Filtreleme — kredi kartı, telefon numarası gibi hassas veriler otomatik filtrelenir\n• AES-256 Şifreleme — satın alma bilgisi ve ekran izni verisi cihazda şifreli saklanır\n• KVKK ve GDPR uyumlu\nGizlilik için öneri: En yüksek gizlilik için ML Kit OCR + ML Kit Offline çeviri kombinasyonunu kullanın. Bu mod tamamen çevrimdışı çalışır ve hiçbir veri cihazınızdan çıkmaz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "İnternet bağlantısı neden gerekiyor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "İnternet bağlantısı OCR ve çeviri seçiminize bağlıdır:\n• ML Kit OCR — tamamen offline çalışır\n• Cloud Vision / Azure OCR — internet gerektirir (Pro)\n• ML Kit Çeviri — offline (59 dil)\n• Groq, Gemini ve diğer bulut çeviri motorları — internet gerektirir\n• Hiçbir çeviri metni saklanmaz"
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 <div id="dc-root"><div class="sc-host"><div style="position: relative; background: rgb(11, 11, 13); color: rgb(244, 242, 239); font-family: &quot;Instrument Sans&quot;, sans-serif; overflow-x: hidden; min-height: 100vh;">
@@ -124,9 +317,9 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>OCR (Optik Karakter Tanıma) teknolojisi ile metni okur</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Google ML Kit ve TensorFlow GPU ile hızlı işleme yapar</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Metni Google ML Kit ile cihazında tanır (Pro'da Cloud Vision ve Azure bulut motorları da var)</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>50+ farklı dilde çeviri sağlar (9 güçlü çeviri motoru)</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>105 dilde çeviri sağlar (9 çeviri motoru)</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Herhangi bir uygulama üzerinde overlay olarak çalışır</span></div>
                         
@@ -137,58 +330,33 @@
               </div>
             </div>
           
-            <div style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+            <div id="diller" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
               <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
                 <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Hangi dilleri destekliyor?</span>
                 <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
               </button>
               <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
                 <div style="padding: 0px 22px 22px;">
-                  
-                    
-                      <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">OCR KAYNAK DİLLERİ (50 DİL)</div>
-                    
-                    
-                    
-                  
-                    
-                    
-                    
-                      <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca, Portekizce</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Türkçe, Çince, Japonca, Korece, Arapça, Hintçe, Rusça</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Tayca, Vietnamca, Endonezce, Bengalce, Farsça, Urduca, Tamilce</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Çekçe, Danca, Fince, Norveççe, Bulgarca, Hırvatça, Slovakça ve daha fazlası</span></div>
-                        
-                      </div>
-                    
-                  
-                    
-                      <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">ÇEVİRİ HEDEF DİLLERİ (50+ DİL)</div>
-                    
-                    
-                    
-                  
-                    
-                    
-                    
-                      <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Tüm OCR dilleri + Arapça, Bengalce, Hollandaca, Yunanca</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Hintçe, Macarca, İbranice, Endonezce, Malayca, Farsça</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Lehçe, Rumence, Rusça, İsveççe, Svahili, Tamilce</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Tayca, Ukraynaca, Urduca, Vietnamca ve daha fazlası</span></div>
-                        
-                      </div>
-                    
-                  
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Dil listesinde 105 dil var; aynı liste kaynak ve hedef için geçerli. Bir dili Türkçe ya da İngilizce adıyla veya kendi dilindeki adıyla (ör. “eesti”) aratabilirsiniz.</p>
+                  <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">KAYNAK DİL: OTOMATİK ALGILA</div>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kaynak listesinin başındaki “Otomatik algıla” her metnin dilini kendisi bulur; birden çok dilin karıştığı sohbetler için en doğru ayar budur</span></div>
+                  </div>
+                  <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">EKRANDAN OKUMA (OCR)</div>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Ücretsiz planda: Latin alfabeli diller (Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Endonezce ve diğerleri); Manga modunda Japonca da</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Pro'da: Çince, Japonca, Korece, Arapça, Hintçe, Rusça, Tayca gibi Latin dışı alfabeler de (hangi alfabelerin okunduğu motora göre değişir)</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Sohbet modu ekranı okumaz, mesaj metnini doğrudan alır; bu yüzden her dilde çalışır</span></div>
+                  </div>
+                  <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">HEDEF DİL</div>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Günlük ücretsiz dakikalar sürerken 105 dilin hepsine çevirebilirsiniz</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Dakikalar bitince çeviri ML Kit ile sürer: seçili diliniz ML Kit'in 59 çevrimdışı dilindense devam eder; listeden yeni seçim için Latin alfabeli diller açık kalır</span></div>
+                  </div>
+                  <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">ÇEVRİMDIŞI</div>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>ML Kit ile 59 dil internetsiz çevrilir; her dilin paketi bir kez indirilir</span></div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -240,11 +408,11 @@
               </button>
               <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
                 <div style="padding: 0px 22px 22px;">
-                    <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Manga modu (v4.2 ile yeni), manga ve webtoon sayfaları için tasarlanmış özel bir çeviri modudur. Konuşma balonlarını bulur, balon içindeki metni (dikey Japonca dahil) okur ve tüm sayfayı tek istekte çevirir; çeviriler balonların üzerine bindirilir.</p>
+                    <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Manga modu, manga ve webtoon sayfaları için tasarlanmış özel bir çeviri modudur. Konuşma balonlarını bulur, balon içindeki metni (dikey Japonca dahil) okur ve tüm sayfayı tek istekte çevirir; çeviriler balonların üzerine bindirilir.</p>
                     <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">NASIL BAŞLATILIR</div>
                     <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kayan butonun mod seçicisinden <strong style="color: rgb(244, 242, 239);">Manga</strong>'yı seçin</span></div>
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kaynak dili Japonca / Çince / Korece, hedef dili kendi dilinize ayarlayın</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kaynak dili Japonca (Çince ve Korece Pro'da), hedef dili kendi dilinize ayarlayın</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Manga uygulamanızı açın — sayfa göründüğünde çeviri otomatik gelir, kaydırınca yenilenir</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Ücretsiz kullanımda çeviri yaptığınız dakikalar sayılır; günde 10 dakika ücretsizdir</span></div>
                     </div>
@@ -263,12 +431,29 @@
                     <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;"><strong style="color: rgb(244, 242, 239);">Manga OCR</strong>, yalnızca Japonca manga balonları için eğitilmiş, isteğe bağlı ve tamamen cihaz içinde çalışan ek bir metin tanıma motorudur. Dikey Japonca ve el yazısına benzeyen manga fontlarında standart motorlardan çok daha isabetlidir. Ayarlar › OCR Ayarları › OCR Motoru listesinden seçildiğinde tek seferlik ~119 MB indirilir (Wi-Fi önerilir); uygulamanın kendi boyutunu artırmaz.</p>
                     <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: rgb(255, 185, 151); letter-spacing: 0.05em; margin: 14px 0px 8px;">HANGİ DİLLER</div>
                     <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Japonca manga:</strong> Manga OCR önerilir — balon metni cihazda okunur, buluta gönderilmez</span></div>
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Çince manhua / Korece webtoon:</strong> Manga modu standart motorlarla (ML Kit, Azure OCR, Cloud Vision) çalışır; Manga OCR bu dilleri desteklemez ve sayfa Japonca değilse otomatik devre dışı kalır</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Japonca manga:</strong> Manga OCR önerilir — balon metni cihazda okunur; ücretsiz planda sayfa buluta hiç gitmez, Pro'da balonların yeri Azure ile bulunur</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Çince manhua / Korece webtoon:</strong> Pro'da Manga modu bunları standart motorlarla (Azure OCR, Cloud Vision, ML Kit) okur; Manga OCR bu dilleri desteklemez ve sayfa Japonca değilse otomatik devre dışı kalır</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Silme:</strong> Ayarlar › Gizlilik ve Veri › Çeviri Önbelleğini Temizle modeli cihazdan kaldırır; dilediğinizde yeniden indirebilirsiniz</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span><strong style="color: rgb(244, 242, 239);">Gereksinim:</strong> Android 7.0+; orta seviye bir telefonda sayfa başına 3–6 saniye</span></div>
                     </div>
                     <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Manga OCR, açık kaynaklı <em>manga-ocr</em> modeline dayanır (Apache 2.0).</p>
+                </div>
+              </div>
+            </div>
+            <div id="dokunma-kaydirma" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Dokunma modunda sayfayı nasıl kaydırırım?</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Ekrana iki parmakla dokunun: kaydırma kipine geçilir. Bu dokunuş sayfayı kaydırmaz; ardından sayfayı tek parmakla her zamanki gibi kaydırın.</p>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Son dokunuşunuzdan 5 saniye sonra ekran yeniden okunur ve kelime seçimi açılır; beklemek istemezseniz yüzen düğmeye bir kez dokunun</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Yüzen düğme durumu gösterir: el simgesi kelime seçimi, dikey oklar kaydırma, soluk düğme ekranın okunduğu anlamına gelir</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kelime seçiminde kelimeye dokunun, kelimelerin üstünden çizin ya da bir paragrafın etrafına çerçeve çizin</span></div>
+                  </div>
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Ayrıntılar ve görseller için <a href="nasil-kullanilir.html#dokunma" style="color: rgb(255, 125, 77);">Nasıl Kullanılır › Dokunma modu</a> sayfasına bakın.</p>
                 </div>
               </div>
             </div>
@@ -282,7 +467,7 @@
                 <div style="padding: 0px 22px 22px;">
                     <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Seyahat modu, ekran yerine <strong style="color: rgb(244, 242, 239);">kamerayı</strong> kullanır: menü, tabela, bilet veya belgenin fotoğrafını çekersiniz; metin fotoğrafın üzerine çevrilir ve yapay zeka kısa bir bağlam notu ekler (ör. yemeğin ne olduğu, tarihi bir yerin kısa açıklaması). Bağlam notu AI üretimidir ve hatalı olabilir.</p>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Ana ekrandaki <strong style="color: rgb(244, 242, 239);">Seyahat Çeviri</strong> butonuna dokunun (mod seçicide yer almaz)</span></div>
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kamera iznini verin, odak çerçevesine hizalayıp deklanşöre basın</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kamera iznini verin, odak çerçevesine hizalayıp deklanşöre basın; telefondaki bir fotoğraf için sağ alttaki galeri düğmesine dokunun</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Hedef dili üstteki dil çipinden değiştirebilir, sonucu paylaşabilirsiniz</span></div>
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Pro özelliktir; günlük ücretsiz dakikalarınız sürerken de kullanılabilir</span></div>
                 </div>
@@ -313,7 +498,7 @@
                   
                     
                     
-                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Her dil paketi ~10MB boyutunda. İndirme için internet bağlantısı gerekir, ancak indirdikten sonra çevrimdışı kullanabilirsiniz.</p>
+                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Her dil paketi yaklaşık 30 MB. İndirme için internet bağlantısı gerekir, ancak indirdikten sonra çevrimdışı kullanabilirsiniz.</p>
                     
                     
                   
@@ -328,29 +513,79 @@
               </button>
               <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
                 <div style="padding: 0px 22px 22px;">
-                  
-                    
-                    
-                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">ML Kit offline çeviri için 28 dil mevcuttur:</p>
-                    
-                    
-                  
-                    
-                    
-                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">İngilizce, Türkçe, İspanyolca, Fransızca, Almanca, İtalyanca, Portekizce, Rusça, Çince, Japonca, Korece, Arapça, Hintçe, Hollandaca, Lehçe, İsveççe, Norveççe, Danca, Fince, Çekçe, Ukraynaca, Yunanca, İbranice, Tayca, Vietnamca, Endonezce, Malayca, Farsça.</p>
-                    
-                    
-                  
-                    
-                    
-                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">İnternet bağlantısı olmadan tam çeviri deneyimi için bu dilleri önceden indirin.</p>
-                    
-                    
-                  
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">ML Kit ile 59 dil internetsiz çevrilebilir; aralarında:</p>
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Rusça, Arapça, Çince, Japonca, Korece, Hintçe, Gürcüce, Estonca, Galce ve daha fazlası. Tam liste uygulamada Ayarlar → Çevrimdışı Diller → Dil Paketleri'nde.</p>
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">İnternet bağlantısı olmadan tam çeviri deneyimi için bu dilleri önceden indirin.</p>
                 </div>
               </div>
             </div>
           
+        </div>
+      </section>
+
+      <section style="max-width: 900px; margin: 0px auto; padding: 34px 24px 6px;">
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 18px;">
+          <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
+          <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">ÜCRETSİZ PLAN VE DAKİKALAR</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+            <div id="ucretsiz" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Uygulama ücretsiz mi? Reklamlar var mı?</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Ücretsiz plan — her gün 10 dakika ücretsiz Pro: Groq, Gemini ve DeepSeek çevirisi, Seyahat modu, ekran görüntüsü çevirisi ve premium diller</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Reklam izleyerek +10 dakika — günde en fazla 2 kez</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>ML Kit her zaman ücretsiz — cihazda, çevrimdışı çalışır; dakikalar bitince çeviri onunla sürer</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Pro abonelik — reklamsız, sınırsız çeviri; DeepL, Claude, ChatGPT, Azure ve Google Cloud çevirisi ile Cloud Vision ve Azure metin tanıma</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Google AdMob reklamları — ücretsiz planı mümkün kılar; reklamları yalnızca Pro kaldırır</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kişiselleştirilmiş reklamlar — cihazınızın ayarlarından kapatabilirsiniz</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Reklam ID — Google AdMob, reklam gösterimi için cihaz Reklam ID'si kullanır</span></div>
+                  </div>
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Not: Kişiselleştirilmiş reklamları devre dışı bırakmak için cihazınızın Ayarlar → Google → Reklamlar bölümünden "Reklam kişiselleştirmeyi devre dışı bırak" seçeneğini aktifleştirebilirsiniz.</p>
+                </div>
+              </div>
+            </div>
+            <div id="dakikalar" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Günlük 10 dakika nasıl sayılıyor?</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Süre kronometre gibi akmaz: yalnızca bulut çevirisi yapılan dakikalar sayılır.</p>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Örnek: 09:00'da, 14:00'te ve 22:00'de birer çeviri = 3 dakika</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Dil değiştirmek ya da uygulamayı açmak dakika harcamaz</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>ML Kit ile cihazda yapılan çeviri dakika harcamaz</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Reklam izleyerek 10 dakika eklenir; günde en fazla 2 kez (günde toplam 30 dakikaya kadar)</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Dakikalar her gün UTC gece yarısı yenilenir (Türkiye saatiyle 03:00)</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kalan dakikanız ana ekranda “Bugün ücretsiz Pro: N dk” olarak görünür</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Ücretsiz planda günde en fazla bir hatırlatma gelir: dakikalarınız yenilendiğinde ya da kullanılmayan dakikalarınız sıfırlanmadan önce. Ayarlar → Mod ve Yakalama → Dakika hatırlatıcısı'ndan kapatabilirsiniz</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="dakika-bitince" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Dakikam bitince ne olur?</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Bulut çevirisi durur; çeviri cihazdaki ML Kit ile, internetsiz sürer.</p>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Bir kez pencere açılır: reklam izleyip 10 dakika daha alabilir ya da Pro'ya geçebilirsiniz</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Çeviri sürüyorsa duraklatılır; devam etmek için oynat'a basın</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Seçili diliniz ML Kit'in çevrimdışı dillerindense çeviri sürer (dil paketi gerekir); bu sırada listeden yalnız Latin alfabeli diller yeni seçilebilir, Otomatik algıla ve diğer diller dakikalar yenilenince yeniden açılır</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Seyahat modu ve ekran görüntüsü çevirisi bulut kullandığı için dakikalar yenilenince yeniden çalışır</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
         </div>
       </section>
     
@@ -386,15 +621,15 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Ön plan hizmeti — arka planda sürekli çalışabilmek için</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Bildirimler — kullanıcıyı bilgilendirmek için</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Bildirimler — çeviri servisinin kalıcı bildirimi, ekran görüntüsü çevirisi ve ücretsiz planda günlük dakika hatırlatıcısı için (hatırlatıcı Ayarlar'dan kapatılabilir)</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>İnternet — çeviri API'leri için (isteğe bağlı)</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kamera — yalnızca Seyahat Modu'nda, siz fotoğraf çektiğinizde</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Fotoğraflara erişim — yalnızca <em>Ekran görüntüsü çevirisi</em> ayarını açarsanız; yeni çektiğiniz ekran görüntüsünü okuyup çevirmek için. Hiçbir görsel yüklenmez veya saklanmaz</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Fotoğraflara erişim — yalnızca <em>Ekran görüntüsü çevirisi</em> ayarını açarsanız; yeni çektiğiniz ekran görüntüsünü okuyup çevirmek için. Görsel saklanmaz; ücretsiz planda cihazda okunur, Pro'da bulut OCR seçiliyse metin tanıma için sunucumuz üzerinden Google'a ya da Microsoft'a gönderilir</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Erişilebilirlik — yalnızca Sohbet Modu için; isteğe bağlıdır, kapatabilirsiniz</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Erişilebilirlik — yalnızca Sohbet Modu için; isteğe bağlıdır ve uygulamayı kapattığınızda kendiliğinden kapanır</span></div>
                         
                       </div>
                     
@@ -446,29 +681,33 @@
               </button>
               <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
                 <div style="padding: 0px 22px 22px;">
-                  
-                    
-                    
-                    
-                      <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Uygulamayı Google Play'den indirin</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>İlk açılışta gerekli izinleri verin</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kaynak ve hedef dilleri seçin</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Overlay ayarlarını yapılandırın</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Test çevirisi yaparak çalıştığını doğrulayın</span></div>
-                        
-                      </div>
-                    
-                  
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Uygulamayı Google Play'den indirin</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Başlat'a dokunun; ilk seferde hangi modla başlamak istediğiniz sorulur (modu sonradan yüzen düğmeden değiştirebilirsiniz)</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>İstenen izinleri verin: diğer uygulamaların üzerinde gösterme ve ekran yakalama</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kaynak ve hedef dili seçin</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Oynat'a basın ve ilk çeviriyi ekranda görün</span></div>
+                  </div>
                 </div>
               </div>
             </div>
           
+                    <div id="ekran-izni" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Ekran izni neden her başlatışta soruluyor?</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Android ekran yakalama iznini kalıcı vermez; Android 14 ve sonrasında izin her oturum için yeniden istenir.</p>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Screen Translate de güvenliğiniz için yakalamayı duraklattığınızda bırakır, uygulamayı kapattığınızda tamamen kapatır</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Bu yüzden oynat'a her bastığınızda sistem izni yeniden sorar; “Başlat”a dokunmanız yeterli</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>İzin penceresi açıkken başka bir uygulamaya geçerseniz izin verilmemiş sayılır; oynat'a yeniden basın</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
         </div>
       </section>
     
@@ -494,7 +733,7 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Gerekli izinlerin verildiğinden emin olun</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Android sürümünüzün 6.0+ olduğunu kontrol edin</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Android sürümünüzün 7.0 veya üzeri olduğunu kontrol edin</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Uygulamayı tamamen kapatıp yeniden açın</span></div>
                         
@@ -588,11 +827,11 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Arka plan hizmetini durdurun</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>GPU hızlandırmasını gerektiğinde kapatın</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Sürekli tarama yerine Dokunma modunu kullanın: yalnız seçtiğiniz metni çevirir</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Gereksiz bildirimleri devre dışı bırakın</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Uygulamayı tamamen kapatmak için ayarlardan çıkın</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Uygulamayı tamamen kapatmak için kontrol panelindeki X'e dokunun</span></div>
                         
                       </div>
                     
@@ -601,6 +840,22 @@
               </div>
             </div>
           
+                    <div id="banka" style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
+              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
+                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Banka uygulamam “ekran kaydını kapatın” diyor</span>
+                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
+              </button>
+              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
+                <div style="padding: 0px 22px 22px;">
+                  <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Bazı banka ve ödeme uygulamaları, ekran yakalama açıkken girişe izin vermez. Bu, o uygulamaların güvenlik önlemidir.</p>
+                  <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Banka uygulamasını açmadan önce çeviriyi duraklatın: duraklatınca ekran yakalama bırakılır</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Uyarı sürerse Screen Translate'i kontrol panelindeki X ile kapatın ya da son uygulamalardan kaydırın</span></div>
+                    <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Sohbet modu ekran yakalama kullanmaz; uygulamayı kapattığınızda erişilebilirlik izni de kapanır (bazı banka uygulamaları açık erişilebilirlik hizmetleri için de uyarır)</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
         </div>
       </section>
     
@@ -626,7 +881,7 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>OCR İşleme — ML Kit ve Manga OCR cihazda, Cloud Vision / Azure OCR bulutta çalışır</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Çeviri Seçenekleri — ML Kit (%100 yerel), Gemini · DeepL · Claude · ChatGPT · Groq · Azure (bulut, Pro)</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Çeviri Seçenekleri — ML Kit (%100 yerel) · Groq, Gemini, DeepSeek (bulut, günlük ücretsiz dakikalarla) · DeepL, Claude, ChatGPT, Azure, Google Cloud (bulut, Pro)</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Çeviri Metinleri Saklanmaz — çevirdiğiniz metinler hiçbir zaman kayıt altına alınmaz, sadece anlık işlenir</span></div>
                         
@@ -634,7 +889,7 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Hassas Veri Filtreleme — kredi kartı, telefon numarası gibi hassas veriler otomatik filtrelenir</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>AES-256 Şifreleme — yerel ayarlar ve tercihler şifrelenir</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>AES-256 Şifreleme — satın alma bilgisi ve ekran izni verisi cihazda şifreli saklanır</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>KVKK ve GDPR uyumlu</span></div>
                         
@@ -672,11 +927,11 @@
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>ML Kit OCR — tamamen offline çalışır</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Cloud Vision OCR — internet gerektirir (50 dil desteği)</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Cloud Vision / Azure OCR — internet gerektirir (Pro)</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>ML Kit Çeviri — offline (28 dil)</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>ML Kit Çeviri — offline (59 dil)</span></div>
                         
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Gemini / Google Cloud Çeviri — internet gerektirir</span></div>
+                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Groq, Gemini ve diğer bulut çeviri motorları — internet gerektirir</span></div>
                         
                           <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Hiçbir çeviri metni saklanmaz</span></div>
                         
@@ -687,39 +942,6 @@
               </div>
             </div>
           
-            <div style="border-radius: 16px; background: linear-gradient(rgba(255, 255, 255, 0.043), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden;">
-              <button style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; padding: 20px 22px; font: inherit; color: rgb(244, 242, 239);">
-                <span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em;">Uygulama ücretsiz mi? Reklamlar var mı?</span>
-                <span style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: rgba(255, 125, 77, 0.12); color: rgb(255, 125, 77); font-size: 18px; display: flex; align-items: center; justify-content: center; transition: transform 0.3s; transform: rotate(0deg);">+</span>
-              </button>
-              <div style="max-height: 0px; overflow: hidden; transition: max-height 0.35s;">
-                <div style="padding: 0px 22px 22px;">
-                  
-                    
-                    
-                    
-                      <div style="display: flex; flex-direction: column; gap: 7px; margin: 0px 0px 10px;">
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>%100 Ücretsiz — uygulama tamamen ücretsiz sunulur</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Google AdMob Reklamları — ücretsiz hizmet sunabilmek için kullanılır</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Kişiselleştirilmiş Reklamlar — tercih ederseniz ayarlardan kapatabilirsiniz</span></div>
-                        
-                          <div style="display: flex; gap: 10px; font-size: 0.96rem; line-height: 1.55; color: rgb(183, 178, 170);"><span style="color: rgb(255, 125, 77); margin-top: 1px;">•</span><span>Reklam ID — Google AdMob, reklam gösterimi için cihaz Reklam ID'si kullanır</span></div>
-                        
-                      </div>
-                    
-                  
-                    
-                    
-                      <p style="font-size: 0.98rem; line-height: 1.65; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Not: Kişiselleştirilmiş reklamları devre dışı bırakmak için cihazınızın Ayarlar → Google → Reklamlar bölümünden "Reklam kişiselleştirmeyi devre dışı bırak" seçeneğini aktifleştirebilirsiniz.</p>
-                    
-                    
-                  
-                </div>
-              </div>
-            </div>
           
         </div>
       </section>
@@ -752,8 +974,8 @@
         
           <div style="padding: 22px 20px; border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
             <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; color: rgb(124, 231, 216); letter-spacing: 0.05em; margin-bottom: 10px;">PERFORMANS</div>
-            <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 6px;">GPU hızlandırma</div>
-            <div style="font-size: 0.9rem; line-height: 1.5; color: rgb(143, 138, 130);">Milisaniyelerle ölçülen düşük gecikme</div>
+            <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 6px;">Cihaz içi OCR</div>
+            <div style="font-size: 0.9rem; line-height: 1.5; color: rgb(143, 138, 130);">Oyun modu kare hızını düşürmeyecek şekilde tasarlandı</div>
           </div>
         
       </div>
@@ -818,6 +1040,13 @@
       icon.style.transform = open ? 'rotate(0deg)' : 'rotate(45deg)';
     });
   });
+  function openFromHash() {
+    var target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    var panel = target && target.querySelector('button + div[style*="max-height"]');
+    if (panel && panel.style.maxHeight === '0px') panel.previousElementSibling.click();
+  }
+  openFromHash();
+  window.addEventListener('hashchange', openFromHash);
 </script>
 </body>
 </html>

@@ -181,6 +181,10 @@
               
                 <p style="font-size: 1rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px 0px 10px;">Tap the START button to begin setup.</p>
               
+                <div style="margin-top: 6px; padding: 12px 15px; border-radius: 12px; background: rgba(255, 125, 77, 0.06); border-left: 3px solid rgb(255, 125, 77);">
+                  <p style="font-size: 0.92rem; line-height: 1.55; color: rgb(201, 196, 188); margin: 0px;"><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; color: rgb(255, 185, 151); letter-spacing: 0.05em;">NOTE · </span>On a fresh install, tapping Start first asks which mode you want to begin with. You can change the mode later from the mode picker on the floating button.</p>
+                </div>
+              
               
               
               
@@ -365,7 +369,7 @@
               
               
                 <div style="margin-top: 6px; padding: 12px 15px; border-radius: 12px; background: rgba(255, 125, 77, 0.06); border-left: 3px solid rgb(255, 125, 77);">
-                  <p style="font-size: 0.92rem; line-height: 1.55; color: rgb(201, 196, 188); margin: 0px;"><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; color: rgb(255, 185, 151); letter-spacing: 0.05em;">NOTE · </span>On newer Android versions (API 33 and above) the original text underneath is not hidden completely, even at 100%. This is a restriction of the Android platform itself.</p>
+                  <p style="font-size: 0.92rem; line-height: 1.55; color: rgb(201, 196, 188); margin: 0px;"><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; color: rgb(255, 185, 151); letter-spacing: 0.05em;">NOTE · </span>From Android 12 on, the original text underneath is not hidden completely, even at 100%; the system shows this window at most 80% opaque. This is a restriction of the Android platform itself. Multi-line paragraphs are written on opaque strips, and this setting does not apply to them.</p>
                 </div>
               
               
@@ -396,7 +400,7 @@
                     
                       <div style="display: flex; gap: 9px; font-size: 0.92rem; line-height: 1.5; color: rgb(201, 196, 188);"><span style="color: rgb(55, 219, 200); margin-top: 2px;">•</span><span>The ML Kit products are free.</span></div>
                     
-                      <div style="display: flex; gap: 9px; font-size: 0.92rem; line-height: 1.5; color: rgb(201, 196, 188);"><span style="color: rgb(55, 219, 200); margin-top: 2px;">•</span><span>For the most reliable results, we recommend ML Kit OCR only for the Latin alphabet.</span></div>
+                      <div style="display: flex; gap: 9px; font-size: 0.92rem; line-height: 1.5; color: rgb(201, 196, 188);"><span style="color: rgb(55, 219, 200); margin-top: 2px;">•</span><span>On the free plan, OCR reads Latin-alphabet languages only (plus Japanese in Manga mode).</span></div>
                     
                       <div style="display: flex; gap: 9px; font-size: 0.92rem; line-height: 1.5; color: rgb(201, 196, 188);"><span style="color: rgb(55, 219, 200); margin-top: 2px;">•</span><span>ML Kit translation needs language packs. They download automatically; if something goes wrong you can also download them manually from Settings → Offline Languages.</span></div>
                     
@@ -404,7 +408,7 @@
                 </div>
               
               
-                <span style="display: inline-block; margin-top: 12px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.02em; color: rgb(255, 185, 151); padding: 6px 12px; border-radius: 999px; background: rgba(255, 125, 77, 0.08); border: 1px solid rgba(255, 125, 77, 0.24);">PRO · for higher quality, Cloud Vision / Azure OCR + DeepL / Claude / ChatGPT / Groq translation</span>
+                <span style="display: inline-block; margin-top: 12px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.02em; color: rgb(255, 185, 151); padding: 6px 12px; border-radius: 999px; background: rgba(255, 125, 77, 0.08); border: 1px solid rgba(255, 125, 77, 0.24);">PRO · for higher quality, Cloud Vision / Azure OCR + DeepL / Claude / ChatGPT / Azure / Google Cloud translation</span>
               
               
             </div>
@@ -579,7 +583,7 @@
                   
                     <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
                       <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(255, 125, 77);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Touch mode</span></div>
-                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">Tap a word to translate just that word, or draw across a sentence to translate just that sentence. Double-tap an empty area to scroll the page.</p>
+                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">Tap a word to translate it, draw across words for a sentence, or draw a frame around an area to translate everything inside. Touch with two fingers to scroll. <a href="#touch" style="color: rgb(255, 125, 77);">Details below ↓</a></p>
                     </div>
                   
                     <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
@@ -588,13 +592,13 @@
                     </div>
                   
                     <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 125, 77, 0.07); border: 1px solid rgba(255, 125, 77, 0.28);">
-                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(255, 125, 77);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Manga mode</span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 9.5px; letter-spacing: 0.08em; color: rgb(255, 125, 77); padding: 2px 7px; border-radius: 999px; border: 1px solid rgba(255, 125, 77, 0.45);">NEW</span></div>
+                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(255, 125, 77);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Manga mode</span></div>
                       <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">For manga and webtoon pages: finds the speech balloons, reads vertical Japanese and translates the whole page in one go. <a href="#manga" style="color: rgb(255, 125, 77);">Details below ↓</a></p>
                     </div>
                   
                     <div style="padding: 14px 15px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
-                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(55, 219, 200);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Travel mode</span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 9.5px; letter-spacing: 0.08em; color: rgb(124, 231, 216); padding: 2px 7px; border-radius: 999px; border: 1px solid rgba(55, 219, 200, 0.4);">PRO</span></div>
-                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">Not in the mode picker — it is the <strong style="color: rgb(201, 196, 188);">Travel Translate</strong> button on the home screen. Photograph a menu, a sign or a document; the AI translates it instantly and adds a short context note.</p>
+                      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(55, 219, 200);"></span><span style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239);">Travel mode</span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 9.5px; letter-spacing: 0.08em; color: rgb(124, 231, 216); padding: 2px 7px; border-radius: 999px; border: 1px solid rgba(55, 219, 200, 0.4);">CAMERA</span></div>
+                      <p style="font-size: 0.86rem; line-height: 1.5; color: rgb(143, 138, 130); margin: 0px;">Not in the mode picker — it is the <strong style="color: rgb(201, 196, 188);">Travel Translate</strong> button on the home screen. Photograph a menu, a sign or a document, or pick a photo from your gallery; the AI translates it and adds a short context note. On the free plan it runs on your daily minutes.</p>
                     </div>
                   
                 </div>
@@ -605,10 +609,117 @@
       
     
 
+    <section id="touch" style="max-width: 1000px; margin: 0px auto; padding: 44px 24px 8px;">
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
+        <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">TOUCH MODE</span>
+      </div>
+      <h2 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -0.02em; margin: 14px 0px 8px; color: rgb(246, 244, 241);">Touch mode: word, sentence and area selection</h2>
+      <p style="font-size: 1.02rem; line-height: 1.6; color: rgb(168, 162, 154); max-width: 70ch; margin: 0px;">Pick <strong style="color: rgb(244, 242, 239); font-weight: 600;">Touch</strong> in the mode selector and press play: the screen is read once and only the text you select is translated. Because the screen isn't scanned continuously, it is easy on the battery — ideal for language learning or when you just want to look up one word.</p>
+    </section>
+    <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+      <div style="padding: 26px 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.22rem; margin: 0px 0px 18px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">What to translate: selection gestures</h3>
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">1</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Tap a word</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">The translation appears over the word you tapped.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">2</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Draw across words</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">Drag your finger along a line; the words your line passes over are translated as one sentence. You can start the line slightly outside the text.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">3</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Frame an area</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">Draw a frame around a paragraph that ends where it started. All the text inside the frame is translated in reading order, in one piece.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">4</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Clear translations</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">Press and hold on a word for about a second to remove the translations on screen.</p>
+              </div>
+            </div>
+
+        </div>
+      </div>
+    </section>
+    <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+      <div style="padding: 26px 24px; border-radius: 20px; background: linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 255, 255, 0.08);">
+        <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.22rem; margin: 0px 0px 18px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">Scrolling the page</h3>
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">1</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Touch with two fingers</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">Touching the screen with two fingers switches to scroll mode. That touch itself doesn't scroll; after it, scroll the page with one finger as usual.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">2</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Returns to reading on its own</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">5 seconds after your last touch the screen is read again and word selection turns back on. If you don't want to wait, tap the floating button once.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">3</div>
+              <div>
+                <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">If the screen changed by itself</div>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">For a video or a page that scrolls by itself, briefly tap an empty area and the screen is read again.</p>
+              </div>
+            </div>
+
+        </div>
+      </div>
+    </section>
+    <section style="max-width: 1000px; margin: 0px auto; padding: 14px 24px;">
+      <div style="padding: 26px 24px; border-radius: 20px; background: linear-gradient(rgba(255, 125, 77, 0.07), rgba(255, 255, 255, 0.016)); border: 1px solid rgba(255, 125, 77, 0.24);">
+        <h3 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.22rem; margin: 0px 0px 18px; color: rgb(244, 242, 239); letter-spacing: -0.01em;">What the floating button shows</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px;">
+            <div style="padding: 16px 17px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+              <div role="img" aria-label="Hand icon" style="width: 40px; height: 40px; border-radius: 50%; background: rgb(255, 125, 77); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; opacity: 1; box-shadow: 0 0 0 4px rgba(255, 125, 77, 0.18);"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M9,11.24V7.5a2.5,2.5 0 0,1 5,0v3.74c1.21-0.81,2-2.18,2-3.74C16,5.01,13.99,3,11.5,3S7,5.01,7,7.5c0,1.56,0.79,2.93,2,3.74z M18.84,15.87l-4.54-2.26c-0.17-0.07-0.35-0.11-0.54-0.11H13v-6c0-0.55-0.45-1-1-1s-1,0.45-1,1v9.74l-3.43-0.72 c-0.08-0.01-0.15-0.03-0.24-0.03c-0.31,0-0.59,0.13-0.79,0.33l-0.79,0.8l4.94,4.94c0.27,0.27,0.65,0.44,1.06,0.44h6.79 c0.75,0,1.33-0.55,1.44-1.28l0.75-5.27C20.12,16.65,19.6,16.14,18.84,15.87z"/></svg></div>
+              <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.08em; color: rgb(255, 185, 151); margin-bottom: 8px;">WORD SELECTION</div>
+              <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239); margin-bottom: 6px;">Hand icon</div>
+              <p style="font-size: 0.88rem; line-height: 1.55; color: rgb(143, 138, 130); margin: 0px;">You can tap a word, draw across words or frame an area. Tapping the button now stops translation.</p>
+            </div>
+
+            <div style="padding: 16px 17px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+              <div role="img" aria-label="Vertical arrows" style="width: 40px; height: 40px; border-radius: 50%; background: rgb(255, 125, 77); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; opacity: 1; box-shadow: 0 0 0 4px rgba(255, 125, 77, 0.18);"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M16,17.01V10h-2v7.01h-3L15,21l4,-3.99h-3zM9,3L5,6.99h3V14h2V6.99h3L9,3z"/></svg></div>
+              <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.08em; color: rgb(255, 185, 151); margin-bottom: 8px;">SCROLLING</div>
+              <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239); margin-bottom: 6px;">Vertical arrows</div>
+              <p style="font-size: 0.88rem; line-height: 1.55; color: rgb(143, 138, 130); margin: 0px;">The page scrolls freely. Tapping the button returns to word selection.</p>
+            </div>
+
+            <div style="padding: 16px 17px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
+              <div role="img" aria-label="Faded button" style="width: 40px; height: 40px; border-radius: 50%; background: rgb(255, 125, 77); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; opacity: 0.5; box-shadow: 0 0 0 4px rgba(255, 125, 77, 0.18);"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M9,11.24V7.5a2.5,2.5 0 0,1 5,0v3.74c1.21-0.81,2-2.18,2-3.74C16,5.01,13.99,3,11.5,3S7,5.01,7,7.5c0,1.56,0.79,2.93,2,3.74z M18.84,15.87l-4.54-2.26c-0.17-0.07-0.35-0.11-0.54-0.11H13v-6c0-0.55-0.45-1-1-1s-1,0.45-1,1v9.74l-3.43-0.72 c-0.08-0.01-0.15-0.03-0.24-0.03c-0.31,0-0.59,0.13-0.79,0.33l-0.79,0.8l4.94,4.94c0.27,0.27,0.65,0.44,1.06,0.44h6.79 c0.75,0,1.33-0.55,1.44-1.28l0.75-5.27C20.12,16.65,19.6,16.14,18.84,15.87z"/></svg></div>
+              <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.08em; color: rgb(255, 185, 151); margin-bottom: 8px;">READING</div>
+              <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239); margin-bottom: 6px;">Faded button</div>
+              <p style="font-size: 0.88rem; line-height: 1.55; color: rgb(143, 138, 130); margin: 0px;">The screen is being read; word selection opens within a second or two.</p>
+            </div>
+
+        </div>
+      </div>
+    </section>
+
     <section id="manga" style="max-width: 1000px; margin: 0px auto; padding: 44px 24px 8px;">
       <div style="display: flex; align-items: center; gap: 12px;">
         <span style="width: 26px; height: 1px; background: rgb(255, 125, 77);"></span>
-        <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">NEW · v4.2</span>
+        <span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.1em; color: rgb(255, 185, 151);">MANGA MODE</span>
       </div>
       <h2 style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -0.02em; margin: 14px 0px 8px; color: rgb(246, 244, 241);">Manga mode and Manga OCR</h2>
       <p style="font-size: 1.02rem; line-height: 1.6; color: rgb(168, 162, 154); max-width: 70ch; margin: 0px;">Manga mode is built for reading manga and webtoon pages: it finds the speech balloons, reads the text inside them (including vertical Japanese) and translates the whole page in <strong style="color: rgb(244, 242, 239); font-weight: 600;">a single request</strong> . The translations are drawn over the balloons; when you scroll, the new page is processed automatically.</p>
@@ -622,7 +733,7 @@
               <div style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 125, 77, 0.12); border: 1px solid rgba(255, 125, 77, 0.3); color: rgb(255, 125, 77); font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 14px;">1</div>
               <div>
                 <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 1.02rem; color: rgb(244, 242, 239); margin-bottom: 4px;">Choose Manga from the mode button</div>
-                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">In the mode picker on the floating button, tap <strong style="color: rgb(244, 242, 239); font-weight: 600;">Manga</strong>. Set the source language to Japanese, Chinese or Korean, and the target language to your own.</p>
+                <p style="font-size: 0.96rem; line-height: 1.6; color: rgb(168, 162, 154); margin: 0px;">In the mode picker on the floating button, tap <strong style="color: rgb(244, 242, 239); font-weight: 600;">Manga</strong>. Set the source language to Japanese (Chinese and Korean need Pro), and the target language to your own.</p>
               </div>
             </div>
 
@@ -680,13 +791,13 @@
             <div style="padding: 16px 17px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
               <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.08em; color: rgb(255, 185, 151); margin-bottom: 8px;">LANGUAGE</div>
               <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239); margin-bottom: 6px;">Japanese only</div>
-              <p style="font-size: 0.88rem; line-height: 1.55; color: rgb(143, 138, 130); margin: 0px;">Manga OCR was trained for Japanese alone. For Chinese manhua and Korean webtoons, the standard engines (ML Kit, Azure, Cloud Vision) already work in Manga mode.</p>
+              <p style="font-size: 0.88rem; line-height: 1.55; color: rgb(143, 138, 130); margin: 0px;">Manga OCR was trained for Japanese alone. Chinese manhua and Korean webtoons are read with Pro, by the standard engines (Azure, Cloud Vision, ML Kit).</p>
             </div>
 
             <div style="padding: 16px 17px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
               <div style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 10.5px; letter-spacing: 0.08em; color: rgb(255, 185, 151); margin-bottom: 8px;">PRIVACY</div>
               <div style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-weight: 600; font-size: 0.98rem; color: rgb(244, 242, 239); margin-bottom: 6px;">Recognition on device</div>
-              <p style="font-size: 0.88rem; line-height: 1.55; color: rgb(143, 138, 130); margin: 0px;">The model runs on your device; balloon images are never sent to the cloud for recognition. Only the text that was read is sent, for translation.</p>
+              <p style="font-size: 0.88rem; line-height: 1.55; color: rgb(143, 138, 130); margin: 0px;">The model runs on your device. On the free plan the page image never goes to the cloud and only the text that was read is sent, for translation; with Pro, the page is sent to Azure to find the balloons.</p>
             </div>
 
             <div style="padding: 16px 17px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);">
